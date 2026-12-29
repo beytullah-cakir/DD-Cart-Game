@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a43c64b93fdd85b4e90eede276e29609, type: 3}
+  m_Name: Healer
+  m_EditorClassIdentifier: CardGame::CardData
+  art: {fileID: 2800000, guid: d8aacf4b51e4c7944adf2f27b57b338a, type: 3}
+  maxHp: 45
+  diceCurve:
+  - 0.5
+  - 0.7
+  - 0.9
+  - 1.1
+  - 1.3
+  - 1.6
+  moves:
+  - title: Asa
+    icon: {fileID: 0}
+    kind: 0
+    power: 10
+    cooldown: 0
+  - title: "\u015Eifa"
+    icon: {fileID: 0}
+    kind: 2
+    power: 12
+    cooldown: 0
+  - title: Kutsal Kubbe
+    icon: {fileID: 0}
+    kind: 3
+    power: 10
+    cooldown: 2

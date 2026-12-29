@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73f73ee607dd3d845a55e7b3548375bd, type: 3}
+  m_Name: Mirror
+  m_EditorClassIdentifier: CardGame::BossData
+  title: "Ayna"
+  art: {fileID: 2800000, guid: 5ac155673fa73a34db0f4a401069774b, type: 3}
+  maxHp: 170
+  rule: "O tur oynad\u0131\u011F\u0131n kart aynada g\u00F6r\u00FCn\u00FCr. Hamleni kopyalar, kart\u0131n\u0131 hapseder."
+  moves:
+  - title: "Taklit"
+    effect: 10
+    damage: 16
+    hitsAll: 0
+    amount: 0
+    turns: 0
+    weight: 40
+    maxUses: 0
+  - title: "\u0130kiz"
+    effect: 11
+    damage: 14
+    hitsAll: 0
+    amount: 25
+    turns: 0
+    weight: 25
+    maxUses: 0
+  - title: "Ayna Hapsi"
+    effect: 12
+    damage: 26
+    hitsAll: 0
+    amount: 0
+    turns: 2
+    weight: 35
+    maxUses: 0
+  champions: []
+  shieldHp: 0
+  shieldBrokenTurns: 0
+  openBonus: 0
+  openBet: 0
+  regen: 0
+  regenStopDamage: 0
+  moltHeal: 0
+  markPenalty: 0
+  maxMarks: 0
+  cleanseRoll: 0
+  clockHours: 0
+  rewindDamage: 0
+  dieMin: 0
+  dieMax: 0
+  rageFactor: 0

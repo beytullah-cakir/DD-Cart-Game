@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73f73ee607dd3d845a55e7b3548375bd, type: 3}
+  m_Name: ShieldKnight
+  m_EditorClassIdentifier: CardGame::BossData
+  title: "Kalkanl\u0131 \u015E\u00F6valye"
+  art: {fileID: 2800000, guid: 268b69e707e5c864e9675c7ac9164fa5, type: 3}
+  maxHp: 110
+  rule: "Kule Kalkan\u0131 hasar\u0131 \u00F6nce kendi al\u0131r. K\u0131r\u0131l\u0131nca 2 tur a\u00E7\u0131kta kal\u0131r ve %50 fazla hasar yer."
+  moves:
+  - title: "D\u00FCello"
+    effect: 3
+    damage: 16
+    hitsAll: 0
+    amount: 0
+    turns: 1
+    weight: 35
+    maxUses: 0
+  - title: "Kalkan F\u0131rlat"
+    effect: 2
+    damage: 22
+    hitsAll: 0
+    amount: 0
+    turns: 1
+    weight: 30
+    maxUses: 0
+  - title: "Silahs\u0131zland\u0131r"
+    effect: 4
+    damage: 14
+    hitsAll: 0
+    amount: 0
+    turns: 2
+    weight: 35
+    maxUses: 0
+  champions: []
+  shieldHp: 30
+  shieldBrokenTurns: 2
+  openBonus: 0.5
+  openBet: 0
+  regen: 0
+  regenStopDamage: 0
+  moltHeal: 0
+  markPenalty: 0
+  maxMarks: 0
+  cleanseRoll: 0
+  clockHours: 0
+  rewindDamage: 0
+  dieMin: 0
+  dieMax: 0
+  rageFactor: 0

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a43c64b93fdd85b4e90eede276e29609, type: 3}
+  m_Name: Trickster
+  m_EditorClassIdentifier: CardGame::CardData
+  art: {fileID: 2800000, guid: 36c5ec121a138064d81e10cbc2ff4d87, type: 3}
+  maxHp: 40
+  diceCurve:
+  - 0.2
+  - 0.5
+  - 0.8
+  - 1.2
+  - 1.7
+  - 2.2
+  moves:
+  - title: "B\u0131\xE7ak"
+    icon: {fileID: 2800000, guid: 3b00e612b632df34f915ef41cf01ec8b, type: 3}
+    kind: 0
+    power: 11
+    cooldown: 0
+  - title: Aldatmaca
+    icon: {fileID: 0}
+    kind: 1
+    power: 10
+    cooldown: 0
+  - title: "B\xFCy\xFCk Numara"
+    icon: {fileID: 2800000, guid: 226420987f4de8648b622f4b93b24078, type: 3}
+    kind: 0
+    power: 19
+    cooldown: 2

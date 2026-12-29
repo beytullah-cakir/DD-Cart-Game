@@ -1,0 +1,83 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73f73ee607dd3d845a55e7b3548375bd, type: 3}
+  m_Name: HouseMaster
+  m_EditorClassIdentifier: CardGame::BossData
+  title: "Salonun Sahibi"
+  art: {fileID: 2800000, guid: 270a1d4bad003bb48b45c60ebfbf45c2, type: 3}
+  maxHp: 160
+  rule: "Kendi zar\u0131n\u0131 atar, g\u00FCc\u00FC x0,7 ile x1,3 aras\u0131nda de\u011Fi\u015Fir. Can\u0131 yar\u0131ya inince maskesi k\u0131r\u0131l\u0131r, hasar\u0131 iki kat\u0131na \u00E7\u0131kar."
+  moves:
+  - title: "Krupiye K\u00FCre\u011Fi"
+    effect: 18
+    damage: 28
+    hitsAll: 0
+    amount: 20
+    turns: 0
+    weight: 45
+    maxUses: 0
+  - title: "Eski \u015Eampiyonlar"
+    effect: 19
+    damage: 0
+    hitsAll: 0
+    amount: 0
+    turns: 0
+    weight: 35
+    maxUses: 0
+  - title: "Kasadan \u00C7ek"
+    effect: 20
+    damage: 0
+    hitsAll: 0
+    amount: 20
+    turns: 0
+    weight: 20
+    maxUses: 2
+  champions:
+  - title: "Deprem"
+    effect: 0
+    damage: 8
+    hitsAll: 1
+    amount: 0
+    turns: 0
+    weight: 0
+    maxUses: 0
+  - title: "Et Koparma"
+    effect: 8
+    damage: 20
+    hitsAll: 0
+    amount: 0
+    turns: 0
+    weight: 0
+    maxUses: 0
+  - title: "Lanetli Sikke"
+    effect: 13
+    damage: 20
+    hitsAll: 0
+    amount: 1
+    turns: 0
+    weight: 0
+    maxUses: 0
+  shieldHp: 0
+  shieldBrokenTurns: 0
+  openBonus: 0
+  openBet: 0
+  regen: 0
+  regenStopDamage: 0
+  moltHeal: 0
+  markPenalty: 3
+  maxMarks: 3
+  cleanseRoll: 15
+  clockHours: 0
+  rewindDamage: 0
+  dieMin: 0.7
+  dieMax: 1.3
+  rageFactor: 2

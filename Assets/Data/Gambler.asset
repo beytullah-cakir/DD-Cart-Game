@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73f73ee607dd3d845a55e7b3548375bd, type: 3}
+  m_Name: Gambler
+  m_EditorClassIdentifier: CardGame::BossData
+  title: "Kumarbaz"
+  art: {fileID: 2800000, guid: c4bb062cd2c6c6b4db957f9f3e24ab80, type: 3}
+  maxHp: 160
+  rule: "Her tur zar\u0131n\u0131 a\u00E7\u0131k atar. Senin zar\u0131n e\u015Fit veya b\u00FCy\u00FCkse bahsi kazan\u0131rs\u0131n."
+  moves:
+  - title: "Y\u00FCksek Bahis"
+    effect: 5
+    damage: 30
+    hitsAll: 0
+    amount: 10
+    turns: 0
+    weight: 40
+    maxUses: 0
+  - title: "Rehin"
+    effect: 6
+    damage: 14
+    hitsAll: 0
+    amount: 0
+    turns: 0
+    weight: 30
+    maxUses: 0
+  - title: "Ya \u00C7ift Ya Hi\u00E7"
+    effect: 7
+    damage: 14
+    hitsAll: 0
+    amount: 20
+    turns: 0
+    weight: 30
+    maxUses: 0
+  champions: []
+  shieldHp: 0
+  shieldBrokenTurns: 0
+  openBonus: 0
+  openBet: 1
+  regen: 0
+  regenStopDamage: 0
+  moltHeal: 0
+  markPenalty: 0
+  maxMarks: 0
+  cleanseRoll: 0
+  clockHours: 0
+  rewindDamage: 0
+  dieMin: 0
+  dieMax: 0
+  rageFactor: 0

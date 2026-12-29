@@ -1,0 +1,74 @@
+/* Reference size 1920x1080. The d20 and the parchment table are scene objects behind this screen.
+   Dark ink on parchment, bone text on dark plates. */
+.screen { width: 1920px; height: 1080px; align-self: center; color: #24150D; -unity-font-definition: url("../Fonts/GrenzeGotisch-SemiBold.ttf"); font-size: 28px; -unity-text-align: middle-center; }
+.screen Label { margin: 0; padding: 0; }
+.away { opacity: 0; visibility: hidden; translate: 0 40px; }
+
+.screen .turn { position: absolute; right: 48px; top: 36px; padding: 8px 26px; font-size: 32px; color: #EBDDB8; background-color: #2C1C15; border-width: 3px; border-color: #B08C48; border-radius: 6px; }
+
+/* Card pictures are 832x1248 with a clear 52px edge. Bosses keep it, because horns and chains reach into it. */
+.boss-card { position: absolute; left: 830px; top: -8px; width: 260px; height: 390px; transition-property: -unity-background-image-tint-color; transition-duration: 0.12s; }
+.boss-card.flash { -unity-background-image-tint-color: #FF4A3A; }
+.boss-bar { left: 750px; top: 336px; width: 420px; height: 44px; }
+.boss-bar .bar-text { font-size: 30px; }
+
+/* Special rule of the boss and its state this turn */
+.boss-info { position: absolute; left: 48px; top: 36px; width: 620px; padding: 14px 22px; background-color: #EBDDB8; border-width: 4px; border-color: #B08C48; border-radius: 12px; }
+.boss-name { font-size: 38px; -unity-text-align: middle-left; }
+.boss-rule { font-size: 25px; white-space: normal; -unity-text-align: upper-left; }
+.boss-state { font-size: 30px; color: #7A1A16; white-space: normal; -unity-text-align: upper-left; }
+
+/* The glow keeps the text clear of the lines drawn on the table */
+.message { position: absolute; left: 0; right: 0; top: 682px; height: 48px; font-size: 36px; text-shadow: 0 0 10px #D3AD6B; }
+.multiplier { position: absolute; left: 1150px; top: 470px; width: 400px; height: 110px; font-size: 104px; color: #7A1A16; -unity-text-align: middle-left; }
+
+/* Move cards */
+.actions { position: absolute; left: 0; right: 0; top: 400px; height: 270px; flex-direction: row; justify-content: center; transition-property: opacity, translate; transition-duration: 0.18s; }
+.action { width: 180px; height: 270px; margin: 0 10px; padding: 17px 7px 9px 7px; align-items: center; background-color: rgba(0,0,0,0); background-image: url("../Art/MoveDamage.png"); border-width: 4px; border-radius: 13px; border-color: rgba(0,0,0,0); transition-property: translate; transition-duration: 0.12s; }
+.action:hover:enabled, .action:focus, .action.selected { background-color: rgba(0,0,0,0); border-color: #E3BC62; translate: 0 -10px; }
+.action:disabled { opacity: 0.4; }
+.action-icon { width: 104px; height: 104px; background-image: url("../Art/IconDamage.png"); }
+.action-title { height: 45px; font-size: 23px; color: #24150D; }
+.action-range { height: 45px; font-size: 44px; color: #EBDDB8; }
+.action-wait { height: 24px; font-size: 21px; color: #D9B25A; }
+.action.shield, .action.shieldall { background-image: url("../Art/MoveShield.png"); }
+.action.heal { background-image: url("../Art/MoveHeal.png"); }
+.action.shield .action-icon { background-image: url("../Art/IconShield.png"); }
+.action.shieldall .action-icon { background-image: url("../Art/IconShieldAll.png"); }
+.action.heal .action-icon { background-image: url("../Art/IconHeal.png"); }
+
+/* Bubble beside the move cards, clear of the boss HP */
+.tip { position: absolute; left: 1282px; top: 410px; width: 400px; padding: 14px 18px; background-color: #EBDDB8; border-width: 4px; border-color: #B08C48; border-radius: 12px; transition-property: opacity; transition-duration: 0.12s; }
+.tip-tail { position: absolute; left: -14px; top: 60px; width: 22px; height: 22px; rotate: 45deg; background-color: #EBDDB8; border-left-width: 4px; border-bottom-width: 4px; border-color: #B08C48; }
+.tip-text { font-size: 26px; white-space: normal; }
+
+/* Hand: upright cards side by side, their lower edge below the screen edge */
+.hand { position: absolute; left: 0; right: 0; top: 752px; flex-direction: row; justify-content: center; }
+.slot { width: 280px; height: 440px; margin: 0 12px; transition-property: translate; transition-duration: 0.18s; }
+.slot:hover { translate: 0 -10px; }
+.slot.raised { translate: 0 -14px; }
+.slot.fallen { translate: 0 16px; }
+.slot .bar { left: 14px; right: 14px; top: 266px; height: 42px; }
+.state { position: absolute; left: 14px; right: 14px; top: 14px; font-size: 28px; color: #F3E7C6; text-shadow: 2px 2px 4px #000000; white-space: normal; }
+.lost { position: absolute; left: 0; right: 0; top: 190px; height: 70px; font-size: 64px; color: #FF5A48; text-shadow: 2px 2px 4px #000000; }
+.card { width: 280px; height: 440px; background-size: 320px 480px; background-position: center; margin: 0; padding: 0; background-color: rgba(0,0,0,0); border-width: 6px; border-color: rgba(0,0,0,0); border-radius: 16px; transition-property: -unity-background-image-tint-color; transition-duration: 0.12s; }
+.card:focus { border-color: #EBDDB8; }
+.card.hit { border-color: #A3211A; }
+.card.choosable { border-color: #6FA3C4; }
+.card.selected, .card:hover:enabled { background-color: rgba(0,0,0,0); border-color: #E3BC62; }
+.card.dead:hover:enabled { border-color: rgba(0,0,0,0); }
+.slot.dimmed .card { -unity-background-image-tint-color: #8C8C8C; }
+.slot.dimmed .fill { background-color: #4A1412; }
+.slot.dimmed .bar-text { color: #A39A82; }
+.card.dead, .slot.dimmed .card.dead { -unity-background-image-tint-color: #4A4039; }
+.card.flash, .slot.dimmed .card.flash { -unity-background-image-tint-color: #FF4A3A; }
+
+/* One HP bar for the boss and the cards: a plate on the lower part of the picture */
+.bar { position: absolute; background-color: #1A100B; border-width: 3px; border-color: #B08C48; border-radius: 4px; }
+/* Lost HP: stays for a moment behind the red bar, then drains */
+.trail { position: absolute; left: 0; top: 0; bottom: 0; background-color: #E2CE9A; }
+.fill { position: absolute; left: 0; top: 0; bottom: 0; background-color: #7C1D1A; }
+.bar-text { position: absolute; left: 0; right: 0; top: 0; bottom: 0; font-size: 28px; color: #F3E7C6; text-shadow: 1px 1px 2px #000000; }
+
+.restart { position: absolute; top: 516px; left: 790px; width: 340px; height: 92px; margin: 0; font-size: 42px; color: #EBDDB8; background-color: #2C1C15; border-width: 5px; border-color: #B08C48; border-radius: 6px; }
+.restart:hover, .restart:focus { background-color: #5E1815; }

@@ -3,6 +3,10 @@
 Indie game development managed through 49 coordinated Claude Code subagents.
 Each agent owns a specific domain, enforcing separation of concerns and quality.
 
+## Game
+
+@design/game-overview.md
+
 ## Technology Stack
 
 - **Engine**: Unity 6000.6.3f1

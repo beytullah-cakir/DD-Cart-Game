@@ -1,0 +1,1055 @@
+fileFormatVersion: 2
+guid: c4bb062cd2c6c6b4db957f9f3e24ab80
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7975792479327943879
+    second: Gambler_0
+  - first:
+      213: 4015831363720060411
+    second: Gambler_1
+  - first:
+      213: -1568279999954903049
+    second: Gambler_2
+  - first:
+      213: 998583739634852131
+    second: Gambler_3
+  - first:
+      213: -7861206452922651400
+    second: Gambler_4
+  - first:
+      213: 2191086040909278213
+    second: Gambler_5
+  - first:
+      213: 3224578236919148917
+    second: Gambler_6
+  - first:
+      213: 8621060889627549583
+    second: Gambler_7
+  - first:
+      213: -7895904294167291612
+    second: Gambler_8
+  - first:
+      213: 7671276470712836320
+    second: Gambler_9
+  - first:
+      213: 7186689356638803444
+    second: Gambler_10
+  - first:
+      213: 3420761902044412456
+    second: Gambler_11
+  - first:
+      213: 3399963862640044503
+    second: Gambler_12
+  - first:
+      213: 8466184071764853788
+    second: Gambler_13
+  - first:
+      213: -3984388312392822662
+    second: Gambler_14
+  - first:
+      213: -5548023189245682330
+    second: Gambler_15
+  - first:
+      213: 9122356991677830117
+    second: Gambler_16
+  - first:
+      213: 4240869705124324445
+    second: Gambler_17
+  - first:
+      213: 5406852659496354210
+    second: Gambler_18
+  - first:
+      213: 576759097588066194
+    second: Gambler_19
+  - first:
+      213: 1324288439561411227
+    second: Gambler_20
+  - first:
+      213: 3834842142714334946
+    second: Gambler_21
+  - first:
+      213: 3929404743476085244
+    second: Gambler_22
+  - first:
+      213: 5139450970096535082
+    second: Gambler_23
+  - first:
+      213: -8293648423762662306
+    second: Gambler_24
+  - first:
+      213: 3190724451469226265
+    second: Gambler_25
+  - first:
+      213: 2342754060422220912
+    second: Gambler_26
+  - first:
+      213: -5977081061798155292
+    second: Gambler_27
+  - first:
+      213: 4155294474947590780
+    second: Gambler_28
+  - first:
+      213: -1324857163063168477
+    second: Gambler_29
+  - first:
+      213: 4307806480403473964
+    second: Gambler_30
+  - first:
+      213: 7969664593832202437
+    second: Gambler_31
+  - first:
+      213: -9078971585813029001
+    second: Gambler_32
+  - first:
+      213: -8760221338060311901
+    second: Gambler_33
+  - first:
+      213: 3388960921260866304
+    second: Gambler_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Gambler_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 831
+        height: 1243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9330d636ffa405190800000000000000
+      internalID: -7975792479327943879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_1
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 1214
+        width: 139
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd186839591bb730800000000000000
+      internalID: 4015831363720060411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_2
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1227
+        width: 35
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff965e26a95c3ae0800000000000000
+      internalID: -1568279999954903049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_3
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 1219
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 321aa67de9eabdd00800000000000000
+      internalID: 998583739634852131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_4
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 1206
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc698ba16267e290800000000000000
+      internalID: -7861206452922651400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_5
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 1203
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ce6b4352d486e10800000000000000
+      internalID: 2191086040909278213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_6
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 1208
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571750a62d000cc20800000000000000
+      internalID: 3224578236919148917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_7
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 1199
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f5349e33924a770800000000000000
+      internalID: 8621060889627549583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_8
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 1205
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4295da5f0ec1c6290800000000000000
+      internalID: -7895904294167291612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_9
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 1197
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0a6a25e49d57a60800000000000000
+      internalID: 7671276470712836320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_10
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 1210
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f55985a4ef3cb360800000000000000
+      internalID: 7186689356638803444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_11
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 1196
+        width: 30
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82afb8073dcf87f20800000000000000
+      internalID: 3420761902044412456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_12
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1197
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d923d98e191f2f20800000000000000
+      internalID: 3399963862640044503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_13
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 1197
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c144d98be8ded7570800000000000000
+      internalID: 8466184071764853788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_14
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 1197
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a709b98a0fb94b8c0800000000000000
+      internalID: -3984388312392822662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_15
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 1197
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d9167dd467103b0800000000000000
+      internalID: -5548023189245682330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_16
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 1197
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e312430a5f199e70800000000000000
+      internalID: 9122356991677830117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_17
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1197
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d54a6a817889ada30800000000000000
+      internalID: 4240869705124324445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_18
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 1197
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1082ad8dff80b40800000000000000
+      internalID: 5406852659496354210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_19
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 1197
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29726bce75f010800800000000000000
+      internalID: 576759097588066194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_20
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 1198
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ad634c151d06210800000000000000
+      internalID: 1324288439561411227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_21
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 37
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ee8f266c98183530800000000000000
+      internalID: 3834842142714334946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_22
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 30
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf180a99bcc088630800000000000000
+      internalID: 3929404743476085244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_23
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 33
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2604256d6ff25740800000000000000
+      internalID: 5139450970096535082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_24
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 32
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ce5a143ba07ec80800000000000000
+      internalID: -8293648423762662306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_25
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 19
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 911f9f1cbfab74c20800000000000000
+      internalID: 3190724451469226265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_26
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 32
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c029fc762238020800000000000000
+      internalID: 2342754060422220912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_27
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 32
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb6ec531742d0da0800000000000000
+      internalID: -5977081061798155292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_28
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 28
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7af46c2f429aa930800000000000000
+      internalID: 4155294474947590780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_29
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 37
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 322fc79fd692d9de0800000000000000
+      internalID: -1324857163063168477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_30
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 31
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2623919b2768cb30800000000000000
+      internalID: 4307806480403473964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_31
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 6
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0506619bfe99e60800000000000000
+      internalID: 7969664593832202437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_32
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 6
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77fdfb5f173010280800000000000000
+      internalID: -9078971585813029001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_33
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 4
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a23e1f4b117d6680800000000000000
+      internalID: -8760221338060311901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Gambler_34
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 0
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b3f6d9002080f20800000000000000
+      internalID: 3388960921260866304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Gambler_0: -7975792479327943879
+      Gambler_1: 4015831363720060411
+      Gambler_10: 7186689356638803444
+      Gambler_11: 3420761902044412456
+      Gambler_12: 3399963862640044503
+      Gambler_13: 8466184071764853788
+      Gambler_14: -3984388312392822662
+      Gambler_15: -5548023189245682330
+      Gambler_16: 9122356991677830117
+      Gambler_17: 4240869705124324445
+      Gambler_18: 5406852659496354210
+      Gambler_19: 576759097588066194
+      Gambler_2: -1568279999954903049
+      Gambler_20: 1324288439561411227
+      Gambler_21: 3834842142714334946
+      Gambler_22: 3929404743476085244
+      Gambler_23: 5139450970096535082
+      Gambler_24: -8293648423762662306
+      Gambler_25: 3190724451469226265
+      Gambler_26: 2342754060422220912
+      Gambler_27: -5977081061798155292
+      Gambler_28: 4155294474947590780
+      Gambler_29: -1324857163063168477
+      Gambler_3: 998583739634852131
+      Gambler_30: 4307806480403473964
+      Gambler_31: 7969664593832202437
+      Gambler_32: -9078971585813029001
+      Gambler_33: -8760221338060311901
+      Gambler_34: 3388960921260866304
+      Gambler_4: -7861206452922651400
+      Gambler_5: 2191086040909278213
+      Gambler_6: 3224578236919148917
+      Gambler_7: 8621060889627549583
+      Gambler_8: -7895904294167291612
+      Gambler_9: 7671276470712836320
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

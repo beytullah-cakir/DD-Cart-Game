@@ -1,0 +1,1393 @@
+fileFormatVersion: 2
+guid: 270a1d4bad003bb48b45c60ebfbf45c2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7306560708284733116
+    second: HouseMaster_0
+  - first:
+      213: 6021373552768660752
+    second: HouseMaster_1
+  - first:
+      213: 1581165540392793872
+    second: HouseMaster_2
+  - first:
+      213: 6577652176927869636
+    second: HouseMaster_3
+  - first:
+      213: 3873425112515286192
+    second: HouseMaster_4
+  - first:
+      213: -479540518605702299
+    second: HouseMaster_5
+  - first:
+      213: 3191922802125929696
+    second: HouseMaster_6
+  - first:
+      213: -4339676256661771601
+    second: HouseMaster_7
+  - first:
+      213: -4651337283057874512
+    second: HouseMaster_8
+  - first:
+      213: -278633013722031763
+    second: HouseMaster_9
+  - first:
+      213: 8709909946601863765
+    second: HouseMaster_10
+  - first:
+      213: -6350884186521624382
+    second: HouseMaster_11
+  - first:
+      213: 7551762040247405817
+    second: HouseMaster_12
+  - first:
+      213: -3836927120784931129
+    second: HouseMaster_13
+  - first:
+      213: 9124696042971238986
+    second: HouseMaster_14
+  - first:
+      213: 6879364835299354206
+    second: HouseMaster_15
+  - first:
+      213: 4921743932122439522
+    second: HouseMaster_16
+  - first:
+      213: -3603288109276061036
+    second: HouseMaster_17
+  - first:
+      213: 3949281533127842474
+    second: HouseMaster_18
+  - first:
+      213: -4533244890676200496
+    second: HouseMaster_19
+  - first:
+      213: -8169072849853457934
+    second: HouseMaster_20
+  - first:
+      213: -9070623052437499219
+    second: HouseMaster_21
+  - first:
+      213: 5939284073847000161
+    second: HouseMaster_22
+  - first:
+      213: -6492631073808621608
+    second: HouseMaster_23
+  - first:
+      213: 3379594950902382103
+    second: HouseMaster_24
+  - first:
+      213: -3159042733102795345
+    second: HouseMaster_25
+  - first:
+      213: -9218228459578566128
+    second: HouseMaster_26
+  - first:
+      213: 662964766880223455
+    second: HouseMaster_27
+  - first:
+      213: 8429442587516220547
+    second: HouseMaster_28
+  - first:
+      213: 8279801640108193585
+    second: HouseMaster_29
+  - first:
+      213: 7371172878574882291
+    second: HouseMaster_30
+  - first:
+      213: -131431180792207719
+    second: HouseMaster_31
+  - first:
+      213: 3728197851114431697
+    second: HouseMaster_32
+  - first:
+      213: 5016345439583709339
+    second: HouseMaster_33
+  - first:
+      213: -8317876996597388545
+    second: HouseMaster_34
+  - first:
+      213: -3553042986474085594
+    second: HouseMaster_35
+  - first:
+      213: 1624398109681376188
+    second: HouseMaster_36
+  - first:
+      213: 3961028595021729574
+    second: HouseMaster_37
+  - first:
+      213: 6417641946117095848
+    second: HouseMaster_38
+  - first:
+      213: -8737394132951216361
+    second: HouseMaster_39
+  - first:
+      213: -3770269994481770758
+    second: HouseMaster_40
+  - first:
+      213: -3163482624105257857
+    second: HouseMaster_41
+  - first:
+      213: -6453991971828223560
+    second: HouseMaster_42
+  - first:
+      213: -4412395755632779128
+    second: HouseMaster_43
+  - first:
+      213: 7548973497020971195
+    second: HouseMaster_44
+  - first:
+      213: -7606776931705761904
+    second: HouseMaster_45
+  - first:
+      213: -7349149317376652020
+    second: HouseMaster_46
+  - first:
+      213: 4578626588525089421
+    second: HouseMaster_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HouseMaster_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 826
+        height: 1230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb6532b904e166560800000000000000
+      internalID: 7306560708284733116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_1
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 1197
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01535b8f757309350800000000000000
+      internalID: 6021373552768660752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_2
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 1196
+        width: 89
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 017733e7ead61f510800000000000000
+      internalID: 1581165540392793872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_3
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 1197
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca4cd51ec3884b50800000000000000
+      internalID: 6577652176927869636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_4
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1197
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b41d871e9b21c530800000000000000
+      internalID: 3873425112515286192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_5
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 1197
+        width: 74
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56bb91560745859f0800000000000000
+      internalID: -479540518605702299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_6
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 226
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec7f2380ecfb4c20800000000000000
+      internalID: 3191922802125929696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_7
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 37
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa6a79ef6f56c3c0800000000000000
+      internalID: -4339676256661771601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_8
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 41
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b90ec88261237fb0800000000000000
+      internalID: -4651337283057874512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_9
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 32
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d69d66210c8122cf0800000000000000
+      internalID: -278633013722031763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_10
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 40
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a78d803f0dfd870800000000000000
+      internalID: 8709909946601863765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_11
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 31
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0abb41b702dd7a0800000000000000
+      internalID: -6350884186521624382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_12
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 37
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fcc93d809f3dc860800000000000000
+      internalID: 7551762040247405817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_13
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 30
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c64d80dc1f70cac0800000000000000
+      internalID: -3836927120784931129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_14
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 42
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4296b4d4be61ae70800000000000000
+      internalID: 9124696042971238986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_15
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 38
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56e4588ed9687f50800000000000000
+      internalID: 6879364835299354206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_16
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 44
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f979d970c8d4440800000000000000
+      internalID: 4921743932122439522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_17
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 31
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492263f3e8c8efdc0800000000000000
+      internalID: -3603288109276061036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_18
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 44
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa581451aaaec630800000000000000
+      internalID: 3949281533127842474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_19
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 31
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dbf3634acda611c0800000000000000
+      internalID: -4533244890676200496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_20
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 40
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f95230568f91ae80800000000000000
+      internalID: -8169072849853457934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_21
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 41
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da25efb546cae1280800000000000000
+      internalID: -9070623052437499219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_22
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 34
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c09c1c5639c6250800000000000000
+      internalID: 5939284073847000161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_23
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 32
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df59f3107a85e5a0800000000000000
+      internalID: -6492631073808621608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_24
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 30
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e7d35b3bbb6ee20800000000000000
+      internalID: 3379594950902382103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_25
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 32
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa5f02f1f53d824d0800000000000000
+      internalID: -3159042733102795345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_26
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 32
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a5c686e06421080800000000000000
+      internalID: -9218228459578566128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_27
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 26
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0de7461f2533900800000000000000
+      internalID: 662964766880223455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_28
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 31
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 384347b4f556bf470800000000000000
+      internalID: 8429442587516220547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_29
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 31
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 137785139b3c7e270800000000000000
+      internalID: 8279801640108193585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_30
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 32
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd037dcdaaab4660800000000000000
+      internalID: 7371172878574882291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_31
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 32
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 996687499001d2ef0800000000000000
+      internalID: -131431180792207719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_32
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 33
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d4ec0851383db330800000000000000
+      internalID: 3728197851114431697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_33
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 31
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b98a90d7993ad9540800000000000000
+      internalID: 5016345439583709339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_34
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 36
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa6b6c01f6f09c80800000000000000
+      internalID: -8317876996597388545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_35
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 31
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623e4878a3e01bec0800000000000000
+      internalID: -3553042986474085594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_36
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 32
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbbdf5d69750b8610800000000000000
+      internalID: 1624398109681376188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_37
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 33
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f4f6f458668f630800000000000000
+      internalID: 3961028595021729574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_38
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 33
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1c4fd095b001950800000000000000
+      internalID: 6417641946117095848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_39
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 32
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f4cda245a8eb680800000000000000
+      internalID: -8737394132951216361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_40
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 31
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe999f6a6f4dabc0800000000000000
+      internalID: -3770269994481770758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_41
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 32
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f74e511705d0914d0800000000000000
+      internalID: -3163482624105257857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_42
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 28
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1b4ff0f70de66a0800000000000000
+      internalID: -6453991971828223560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_43
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 6
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8802119207504c2c0800000000000000
+      internalID: -4412395755632779128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_44
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 12
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb8f5cc366753c860800000000000000
+      internalID: 7548973497020971195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_45
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 8
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09fca0cdeac4f6690800000000000000
+      internalID: -7606776931705761904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_46
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 9
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0dc57022a3920a90800000000000000
+      internalID: -7349149317376652020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HouseMaster_47
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 5
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d825238af9c8a8f30800000000000000
+      internalID: 4578626588525089421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HouseMaster_0: 7306560708284733116
+      HouseMaster_1: 6021373552768660752
+      HouseMaster_10: 8709909946601863765
+      HouseMaster_11: -6350884186521624382
+      HouseMaster_12: 7551762040247405817
+      HouseMaster_13: -3836927120784931129
+      HouseMaster_14: 9124696042971238986
+      HouseMaster_15: 6879364835299354206
+      HouseMaster_16: 4921743932122439522
+      HouseMaster_17: -3603288109276061036
+      HouseMaster_18: 3949281533127842474
+      HouseMaster_19: -4533244890676200496
+      HouseMaster_2: 1581165540392793872
+      HouseMaster_20: -8169072849853457934
+      HouseMaster_21: -9070623052437499219
+      HouseMaster_22: 5939284073847000161
+      HouseMaster_23: -6492631073808621608
+      HouseMaster_24: 3379594950902382103
+      HouseMaster_25: -3159042733102795345
+      HouseMaster_26: -9218228459578566128
+      HouseMaster_27: 662964766880223455
+      HouseMaster_28: 8429442587516220547
+      HouseMaster_29: 8279801640108193585
+      HouseMaster_3: 6577652176927869636
+      HouseMaster_30: 7371172878574882291
+      HouseMaster_31: -131431180792207719
+      HouseMaster_32: 3728197851114431697
+      HouseMaster_33: 5016345439583709339
+      HouseMaster_34: -8317876996597388545
+      HouseMaster_35: -3553042986474085594
+      HouseMaster_36: 1624398109681376188
+      HouseMaster_37: 3961028595021729574
+      HouseMaster_38: 6417641946117095848
+      HouseMaster_39: -8737394132951216361
+      HouseMaster_4: 3873425112515286192
+      HouseMaster_40: -3770269994481770758
+      HouseMaster_41: -3163482624105257857
+      HouseMaster_42: -6453991971828223560
+      HouseMaster_43: -4412395755632779128
+      HouseMaster_44: 7548973497020971195
+      HouseMaster_45: -7606776931705761904
+      HouseMaster_46: -7349149317376652020
+      HouseMaster_47: 4578626588525089421
+      HouseMaster_5: -479540518605702299
+      HouseMaster_6: 3191922802125929696
+      HouseMaster_7: -4339676256661771601
+      HouseMaster_8: -4651337283057874512
+      HouseMaster_9: -278633013722031763
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1003 @@
+fileFormatVersion: 2
+guid: 268b69e707e5c864e9675c7ac9164fa5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8832922187477944894
+    second: ShieldKnight_0
+  - first:
+      213: 6753011997639664660
+    second: ShieldKnight_1
+  - first:
+      213: -4035132964727148581
+    second: ShieldKnight_2
+  - first:
+      213: -2775522677581881538
+    second: ShieldKnight_3
+  - first:
+      213: -9031289580231814042
+    second: ShieldKnight_4
+  - first:
+      213: -2701819012689411312
+    second: ShieldKnight_5
+  - first:
+      213: 5154286167486936765
+    second: ShieldKnight_6
+  - first:
+      213: 7739656063362613052
+    second: ShieldKnight_7
+  - first:
+      213: 1301787739318574593
+    second: ShieldKnight_8
+  - first:
+      213: 1525971137983736415
+    second: ShieldKnight_9
+  - first:
+      213: -5309064254634153714
+    second: ShieldKnight_10
+  - first:
+      213: 7069517022329813917
+    second: ShieldKnight_11
+  - first:
+      213: 8667153836952027402
+    second: ShieldKnight_12
+  - first:
+      213: -3175223942240490071
+    second: ShieldKnight_13
+  - first:
+      213: -1401689560209093527
+    second: ShieldKnight_14
+  - first:
+      213: 8984686618936500327
+    second: ShieldKnight_15
+  - first:
+      213: -7353205697719970035
+    second: ShieldKnight_16
+  - first:
+      213: -306618960555463481
+    second: ShieldKnight_17
+  - first:
+      213: -4106567914842581662
+    second: ShieldKnight_18
+  - first:
+      213: -4617249554283427114
+    second: ShieldKnight_19
+  - first:
+      213: -3729695083597307652
+    second: ShieldKnight_20
+  - first:
+      213: -6384555884475122705
+    second: ShieldKnight_21
+  - first:
+      213: 7723740616116010912
+    second: ShieldKnight_22
+  - first:
+      213: 4592857519811955943
+    second: ShieldKnight_23
+  - first:
+      213: -8176269406414665584
+    second: ShieldKnight_24
+  - first:
+      213: 4848102119322477621
+    second: ShieldKnight_25
+  - first:
+      213: 4936088061323520901
+    second: ShieldKnight_26
+  - first:
+      213: -3946898028332043942
+    second: ShieldKnight_27
+  - first:
+      213: 5744065556835975998
+    second: ShieldKnight_28
+  - first:
+      213: -5958447606982749722
+    second: ShieldKnight_29
+  - first:
+      213: 3901532450448698841
+    second: ShieldKnight_30
+  - first:
+      213: -49010244306601340
+    second: ShieldKnight_31
+  - first:
+      213: -9056447147647746277
+    second: ShieldKnight_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ShieldKnight_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 831
+        height: 1246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a0a414ee7d49a70800000000000000
+      internalID: 8832922187477944894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_1
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 1225
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414634302a487bd50800000000000000
+      internalID: 6753011997639664660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_2
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 1226
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf28f792f35008c0800000000000000
+      internalID: -4035132964727148581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_3
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 1216
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3fd0b084dc5b79d0800000000000000
+      internalID: -2775522677581881538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_4
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1212
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66498920af96aa280800000000000000
+      internalID: -9031289580231814042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 197
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 013404d3ce5318ad0800000000000000
+      internalID: -2701819012689411312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_6
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 191
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6b4c3f5f3b78740800000000000000
+      internalID: 5154286167486936765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_7
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 197
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f3d64ee28c86b60800000000000000
+      internalID: 7739656063362613052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_8
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 153
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10eda0f3d01e01210800000000000000
+      internalID: 1301787739318574593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_9
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 148
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ae4014aa65d2510800000000000000
+      internalID: 1525971137983736415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_10
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 131
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09aec4603a6256b0800000000000000
+      internalID: -5309064254634153714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_11
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 125
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9bbb81a648fb1260800000000000000
+      internalID: 7069517022329813917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_12
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 121
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0180318e7ae74870800000000000000
+      internalID: 8667153836952027402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_13
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 112
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ada078c5a65fe3d0800000000000000
+      internalID: -3175223942240490071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_14
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 101
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c0d5e75c23c8ce0800000000000000
+      internalID: -1401689560209093527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_15
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 96
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7606ae380e400bc70800000000000000
+      internalID: 8984686618936500327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_16
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 101
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07d50b706a24f990800000000000000
+      internalID: -7353205697719970035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_17
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 67
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc21be0eabaebbf0800000000000000
+      internalID: -306618960555463481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_18
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 64
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2659acd2d3a8207c0800000000000000
+      internalID: -4106567914842581662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_19
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 53
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da0b9d5efb3cefb0800000000000000
+      internalID: -4617249554283427114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_20
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 31
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf069ad05167d3cc0800000000000000
+      internalID: -3729695083597307652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_21
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 31
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: febfa39ff308567a0800000000000000
+      internalID: -6384555884475122705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_22
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 26
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aff9d01b2d303b60800000000000000
+      internalID: 7723740616116010912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_23
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 31
+        width: 44
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec8f5c849b1dbf30800000000000000
+      internalID: 4592857519811955943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_24
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 24
+        width: 62
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09882ca6b4e088e80800000000000000
+      internalID: -8176269406414665584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_25
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 28
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534e801f03be74340800000000000000
+      internalID: 4848102119322477621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_26
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 31
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58b2c3370f1808440800000000000000
+      internalID: 4936088061323520901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_27
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 31
+        width: 34
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a513490a72dc939c0800000000000000
+      internalID: -3946898028332043942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_28
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 31
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33c3c9c03507bf40800000000000000
+      internalID: 5744065556835975998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_29
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 5
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e1540d78775f4da0800000000000000
+      internalID: -5958447606982749722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_30
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 3
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd67aca717052630800000000000000
+      internalID: 3901532450448698841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_31
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 10
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48affb54171e15ff0800000000000000
+      internalID: -49010244306601340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ShieldKnight_32
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 10
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1f3b556d49015280800000000000000
+      internalID: -9056447147647746277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ShieldKnight_0: 8832922187477944894
+      ShieldKnight_1: 6753011997639664660
+      ShieldKnight_10: -5309064254634153714
+      ShieldKnight_11: 7069517022329813917
+      ShieldKnight_12: 8667153836952027402
+      ShieldKnight_13: -3175223942240490071
+      ShieldKnight_14: -1401689560209093527
+      ShieldKnight_15: 8984686618936500327
+      ShieldKnight_16: -7353205697719970035
+      ShieldKnight_17: -306618960555463481
+      ShieldKnight_18: -4106567914842581662
+      ShieldKnight_19: -4617249554283427114
+      ShieldKnight_2: -4035132964727148581
+      ShieldKnight_20: -3729695083597307652
+      ShieldKnight_21: -6384555884475122705
+      ShieldKnight_22: 7723740616116010912
+      ShieldKnight_23: 4592857519811955943
+      ShieldKnight_24: -8176269406414665584
+      ShieldKnight_25: 4848102119322477621
+      ShieldKnight_26: 4936088061323520901
+      ShieldKnight_27: -3946898028332043942
+      ShieldKnight_28: 5744065556835975998
+      ShieldKnight_29: -5958447606982749722
+      ShieldKnight_3: -2775522677581881538
+      ShieldKnight_30: 3901532450448698841
+      ShieldKnight_31: -49010244306601340
+      ShieldKnight_32: -9056447147647746277
+      ShieldKnight_4: -9031289580231814042
+      ShieldKnight_5: -2701819012689411312
+      ShieldKnight_6: 5154286167486936765
+      ShieldKnight_7: 7739656063362613052
+      ShieldKnight_8: 1301787739318574593
+      ShieldKnight_9: 1525971137983736415
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

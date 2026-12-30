@@ -14,12 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: CardGame::BossData
   title: "Ayna"
   art: {fileID: 2800000, guid: 5ac155673fa73a34db0f4a401069774b, type: 3}
-  maxHp: 170
+  maxHp: 130
   rule: "O tur oynad\u0131\u011F\u0131n kart aynada g\u00F6r\u00FCn\u00FCr. Hamleni kopyalar, kart\u0131n\u0131 hapseder."
   moves:
   - title: "Taklit"
     effect: 10
-    damage: 16
+    damage: 11
     hitsAll: 0
     amount: 0
     turns: 0
@@ -27,15 +27,15 @@ MonoBehaviour:
     maxUses: 0
   - title: "\u0130kiz"
     effect: 11
-    damage: 14
+    damage: 7
     hitsAll: 0
-    amount: 25
+    amount: 20
     turns: 0
     weight: 25
     maxUses: 0
   - title: "Ayna Hapsi"
     effect: 12
-    damage: 26
+    damage: 14
     hitsAll: 0
     amount: 0
     turns: 2

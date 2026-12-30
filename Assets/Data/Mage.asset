@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a43c64b93fdd85b4e90eede276e29609, type: 3}
+  m_Name: Mage
+  m_EditorClassIdentifier: CardGame::CardData
+  title: "B\xFCy\xFCc\xFC"
+  art: {fileID: 2800000, guid: 50462ddf85fc31949bccf7f019b307e6, type: 3}
+  maxHp: 35
+  diceCurve:
+  - 0.4
+  - 0.6
+  - 0.9
+  - 1.1
+  - 1.4
+  - 1.8
+  moves:
+  - title: "K\u0131v\u0131lc\u0131m"
+    icon: {fileID: 2800000, guid: 3bf957cd0aceef34e82478fefc25aef3, type: 3}
+    kind: 0
+    power: 12
+    effect: 0
+    amount: 0
+    turns: 0
+    cooldown: 0
+  - title: Odaklan
+    icon: {fileID: 2800000, guid: d626bbedfe6219b4c8d9c9bd7272cb36, type: 3}
+    kind: 1
+    power: 6
+    effect: 7
+    amount: 2
+    turns: 0
+    cooldown: 0
+  - title: Meteor
+    icon: {fileID: 2800000, guid: 65230eb6f0b69c845b4df7919e4dfdf4, type: 3}
+    kind: 0
+    power: 24
+    effect: 8
+    amount: 0
+    turns: 2
+    cooldown: 2

@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a43c64b93fdd85b4e90eede276e29609, type: 3}
+  m_Name: Barbarian
+  m_EditorClassIdentifier: CardGame::CardData
+  title: Barbar
+  art: {fileID: 2800000, guid: 94d08e6e7ca32a846ba4e6577ae79587, type: 3}
+  maxHp: 55
+  diceCurve:
+  - 0.5
+  - 0.6
+  - 0.8
+  - 1.1
+  - 1.4
+  - 1.6
+  moves:
+  - title: Kan Bedeli
+    icon: {fileID: 2800000, guid: 754c94dc23745c94db468072fa8c3f5d, type: 3}
+    kind: 0
+    power: 20
+    effect: 11
+    amount: 8
+    turns: 0
+    cooldown: 0
+  - title: Meydan Okuma
+    icon: {fileID: 2800000, guid: 89f2ced61ffbdf74a92f85fa7749f06c, type: 3}
+    kind: 0
+    power: 9
+    effect: 12
+    amount: 0
+    turns: 0
+    cooldown: 0
+  - title: Son Koz
+    icon: {fileID: 2800000, guid: 789bc9623e2ba03458388c6c8424808c, type: 3}
+    kind: 0
+    power: 14
+    effect: 13
+    amount: 28
+    turns: 0
+    cooldown: 2

@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a43c64b93fdd85b4e90eede276e29609, type: 3}
+  m_Name: Witch
+  m_EditorClassIdentifier: CardGame::CardData
+  title: "Cad\u0131"
+  art: {fileID: 2800000, guid: ad4a7a989788af24783a8ebf41bddfa1, type: 3}
+  maxHp: 40
+  diceCurve:
+  - 0.5
+  - 0.7
+  - 0.9
+  - 1.1
+  - 1.3
+  - 1.6
+  moves:
+  - title: "Kara \u0130\u011Fne"
+    icon: {fileID: 2800000, guid: 00e01f04bb79dcb45a54db444041d76c, type: 3}
+    kind: 0
+    power: 8
+    effect: 9
+    amount: 14
+    turns: 0
+    cooldown: 0
+  - title: Zehir
+    icon: {fileID: 2800000, guid: b90299522799d4349b76e9ef40b35ca8, type: 3}
+    kind: 4
+    power: 5
+    effect: 10
+    amount: 0
+    turns: 3
+    cooldown: 0
+  - title: Lanet
+    icon: {fileID: 2800000, guid: 5fb88c9561092e942b537f7f4cd79a6d, type: 3}
+    kind: 4
+    power: 10
+    effect: 3
+    amount: 10
+    turns: 0
+    cooldown: 2

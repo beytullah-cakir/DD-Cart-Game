@@ -440,9 +440,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: CardGame::BattleView
   cards:
-  - {fileID: 11400000, guid: 8b3dd458249342143afe307d8426ceda, type: 2}
-  - {fileID: 11400000, guid: 1de267f80febd254f96e77dd84d5b955, type: 2}
-  - {fileID: 11400000, guid: 1d1e4fe840ca4e54b86937087332890b, type: 2}
+  - {fileID: 11400000, guid: 5246c4b3945c9014cb49a87700841bca, type: 2}
+  - {fileID: 11400000, guid: b9efd90029af14b4b8a0d6142a770f7b, type: 2}
+  - {fileID: 11400000, guid: 7935d502756ac9d4e94870c4f4b11636, type: 2}
+  - {fileID: 11400000, guid: cdeba74490df86f40bc7bc76418ce09f, type: 2}
+  - {fileID: 11400000, guid: cdf716bd197e3614a981f029b14b6089, type: 2}
+  - {fileID: 11400000, guid: f12d3296fefdcac4d8676767129fbc00, type: 2}
   bosses:
   - {fileID: 11400000, guid: 3a357d31a8742344bac16caf6c66d796, type: 2}
   - {fileID: 11400000, guid: 3380d35e32fe4af40937eaa87eb00cad, type: 2}
@@ -452,6 +455,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 1a604b13c41617e4f9d0637af2a7336f, type: 2}
   - {fileID: 11400000, guid: c9f32e8201041e747bd533f5408ffb29, type: 2}
   - {fileID: 11400000, guid: 015feb8bad3836346b3cfda5d4c2c89e, type: 2}
+  runData: {fileID: 11400000, guid: 17d948af3a900f0409bdf1c216d41d70, type: 2}
   die: {fileID: 721721914}
   readSeconds: 1.2
 --- !u!114 &1853743427

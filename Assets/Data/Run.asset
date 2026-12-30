@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e55b2d3bf79bd8b48a6534dda9f9dabe, type: 3}
+  m_Name: Run
+  m_EditorClassIdentifier: CardGame::RunData
+  recovery: 0.3
+  specialChance: 0.5
+  teamSize: 3
+  maxTeam: 5
+  rewards:
+  - title: "B\xFCy\xFCk \u015Eifa"
+    kind: 0
+    effect: 0
+    amount: 0
+    cost: 0
+    text: "T\xFCm kartlar\u0131n can\u0131 dolar."
+  - title: "Dayan\u0131kl\u0131l\u0131k"
+    kind: 0
+    effect: 1
+    amount: 15
+    cost: 0
+    text: "Se\xE7ti\u011Fin kart\u0131n en y\xFCksek can\u0131 {0} artar, kart o kadar da iyile\u015Fir."
+  - title: Kan Emici
+    kind: 0
+    effect: 2
+    amount: 20
+    cost: 0
+    text: "Se\xE7ti\u011Fin kart, verdi\u011Fi hasar\u0131n %{0} kadar\u0131 iyile\u015Fir."
+  - title: "\u0130kinci \u015Eans"
+    kind: 0
+    effect: 3
+    amount: 0
+    cost: 0
+    text: "Bu ko\u015Fuda bir kez, \xF6lecek ilk kart 1 canla kal\u0131r."
+  - title: Bileme
+    kind: 1
+    effect: 4
+    amount: 25
+    cost: 0
+    text: "Se\xE7ti\u011Fin g\xFC\xE7 %{0} g\xFC\xE7lenir."
+  - title: "\xC7abuk El"
+    kind: 1
+    effect: 5
+    amount: 1
+    cost: 0
+    text: "Se\xE7ti\u011Fin \xF6zel g\xFC\xE7 art\u0131k yaln\u0131z {0} tur bekler."
+  - title: "Sa\u011Flam Z\u0131rh"
+    kind: 1
+    effect: 6
+    amount: 40
+    cost: 0
+    text: "T\xFCm kalkanlar\u0131n %{0} g\xFC\xE7lenir."
+  - title: Son Nefes
+    kind: 1
+    effect: 7
+    amount: 30
+    cost: 0
+    text: "Can\u0131 yar\u0131n\u0131n alt\u0131ndaki kartlar\u0131n sald\u0131r\u0131lar\u0131 %{0} g\xFC\xE7lenir."
+  - title: "Alt\u0131n Zar"
+    kind: 2
+    effect: 8
+    amount: 20
+    cost: 0
+    text: "Se\xE7ti\u011Fin kart\u0131n t\xFCm zar katsay\u0131lar\u0131 %{0} artar."
+  - title: "Keskin U\xE7"
+    kind: 2
+    effect: 9
+    amount: 50
+    cost: 0
+    text: "Se\xE7ti\u011Fin kart y\xFCksek zar at\u0131nca etkisi %{0} artar."
+  - title: Hileli Zar
+    kind: 2
+    effect: 10
+    amount: 80
+    cost: 0
+    text: "Se\xE7ti\u011Fin kart\u0131n en d\xFC\u015F\xFCk zarlar\u0131 bile g\xFCc\xFCn en az %{0} kadar\u0131n\u0131 verir."
+  - title: "U\u011Furlu Say\u0131"
+    kind: 2
+    effect: 11
+    amount: 2
+    cost: 0
+    text: "Zar 20 gelirse hamlenin etkisi {0} kat\u0131na \xE7\u0131kar."
+  - title: "\xC7ift Zar"
+    kind: 2
+    effect: 12
+    amount: 2
+    cost: 0
+    text: "Her sava\u015F\u0131n ilk {0} turunda iki zar at\u0131l\u0131r, y\xFCksek olan ge\xE7erlidir."
+  - title: Yeniden Atma Jetonu
+    kind: 2
+    effect: 13
+    amount: 2
+    cost: 0
+    text: "{0} jeton. Her jetonla bir zar\u0131 yeniden atabilirsin."
+  - title: Yeni Kart
+    kind: 3
+    effect: 14
+    amount: 0
+    cost: 0
+    text: "Tak\u0131ma yeni bir karakter kat\u0131l\u0131r."
+  - title: "Kanl\u0131 Anla\u015Fma"
+    kind: 3
+    effect: 15
+    amount: 15
+    cost: 20
+    text: "T\xFCm kartlar\u0131n can\u0131n\u0131n %{1} kadar\u0131n\u0131 kaybeder. T\xFCm sald\u0131r\u0131lar\u0131n %{0} g\xFC\xE7lenir."

@@ -2,13 +2,14 @@
     <Style src="Battle.uss" />
     <ui:VisualElement name="screen" class="screen" picking-mode="Ignore">
         <ui:VisualElement name="boss" class="boss-card" />
-        <ui:VisualElement class="bar boss-bar" picking-mode="Ignore"><ui:VisualElement name="boss-trail" class="trail" /><ui:VisualElement name="boss-fill" class="fill" /><ui:Label name="boss-hp" class="bar-text" /></ui:VisualElement>
+        <ui:VisualElement class="bar boss-bar" picking-mode="Ignore"><ui:VisualElement name="boss-trail" class="trail" picking-mode="Ignore" /><ui:VisualElement name="boss-fill" class="fill" picking-mode="Ignore" /><ui:VisualElement class="shield-fill" picking-mode="Ignore" /><ui:Label name="boss-hp" class="bar-text" picking-mode="Ignore" /></ui:VisualElement>
         <ui:VisualElement class="boss-info" picking-mode="Ignore">
             <ui:Label name="boss-name" class="boss-name" picking-mode="Ignore" />
             <ui:Label name="boss-rule" class="boss-rule" picking-mode="Ignore" />
             <ui:Label name="boss-state" class="boss-state" picking-mode="Ignore" />
         </ui:VisualElement>
         <ui:Label name="turn" class="turn" picking-mode="Ignore" />
+        <ui:VisualElement name="curtain" class="curtain" picking-mode="Ignore" />
         <ui:Label name="message" class="message" picking-mode="Ignore" />
         <ui:Label name="multiplier" class="multiplier" picking-mode="Ignore" />
         <ui:VisualElement name="actions" class="actions" picking-mode="Ignore">
@@ -31,23 +32,54 @@
             <ui:Label name="wait" class="action-wait" picking-mode="Ignore" />
         </ui:Button>
         </ui:VisualElement>
+        <ui:VisualElement name="rewards" class="actions away" picking-mode="Ignore">
+            <ui:Button class="reward">
+                <ui:Label name="kind" class="reward-kind" picking-mode="Ignore" />
+                <ui:Label name="title" class="reward-title" picking-mode="Ignore" />
+                <ui:Label name="text" class="reward-text" picking-mode="Ignore" />
+            </ui:Button>
+            <ui:Button class="reward">
+                <ui:Label name="kind" class="reward-kind" picking-mode="Ignore" />
+                <ui:Label name="title" class="reward-title" picking-mode="Ignore" />
+                <ui:Label name="text" class="reward-text" picking-mode="Ignore" />
+            </ui:Button>
+            <ui:Button class="reward">
+                <ui:Label name="kind" class="reward-kind" picking-mode="Ignore" />
+                <ui:Label name="title" class="reward-title" picking-mode="Ignore" />
+                <ui:Label name="text" class="reward-text" picking-mode="Ignore" />
+            </ui:Button>
+        </ui:VisualElement>
+        <ui:Button name="reroll" class="restart reroll away" />
+        <ui:Button name="keep" class="restart keep away" text="Kabul et" />
         <ui:Button name="restart" class="restart" text="Yeni koşu" />
         <ui:VisualElement name="hand" class="hand" picking-mode="Ignore">
         <ui:VisualElement class="slot" picking-mode="Ignore">
             <ui:Button name="card" class="card" />
-            <ui:VisualElement class="bar" picking-mode="Ignore"><ui:VisualElement name="trail" class="trail" picking-mode="Ignore" /><ui:VisualElement name="fill" class="fill" picking-mode="Ignore" /><ui:Label name="hp" class="bar-text" picking-mode="Ignore" /></ui:VisualElement>
+            <ui:VisualElement class="bar" picking-mode="Ignore"><ui:VisualElement name="trail" class="trail" picking-mode="Ignore" /><ui:VisualElement name="fill" class="fill" picking-mode="Ignore" /><ui:VisualElement class="shield-fill" picking-mode="Ignore" /><ui:Label name="hp" class="bar-text" picking-mode="Ignore" /></ui:VisualElement>
             <ui:Label name="state" class="state" picking-mode="Ignore" />
             <ui:Label name="lost" class="lost" picking-mode="Ignore" />
         </ui:VisualElement>
         <ui:VisualElement class="slot" picking-mode="Ignore">
             <ui:Button name="card" class="card" />
-            <ui:VisualElement class="bar" picking-mode="Ignore"><ui:VisualElement name="trail" class="trail" picking-mode="Ignore" /><ui:VisualElement name="fill" class="fill" picking-mode="Ignore" /><ui:Label name="hp" class="bar-text" picking-mode="Ignore" /></ui:VisualElement>
+            <ui:VisualElement class="bar" picking-mode="Ignore"><ui:VisualElement name="trail" class="trail" picking-mode="Ignore" /><ui:VisualElement name="fill" class="fill" picking-mode="Ignore" /><ui:VisualElement class="shield-fill" picking-mode="Ignore" /><ui:Label name="hp" class="bar-text" picking-mode="Ignore" /></ui:VisualElement>
             <ui:Label name="state" class="state" picking-mode="Ignore" />
             <ui:Label name="lost" class="lost" picking-mode="Ignore" />
         </ui:VisualElement>
         <ui:VisualElement class="slot" picking-mode="Ignore">
             <ui:Button name="card" class="card" />
-            <ui:VisualElement class="bar" picking-mode="Ignore"><ui:VisualElement name="trail" class="trail" picking-mode="Ignore" /><ui:VisualElement name="fill" class="fill" picking-mode="Ignore" /><ui:Label name="hp" class="bar-text" picking-mode="Ignore" /></ui:VisualElement>
+            <ui:VisualElement class="bar" picking-mode="Ignore"><ui:VisualElement name="trail" class="trail" picking-mode="Ignore" /><ui:VisualElement name="fill" class="fill" picking-mode="Ignore" /><ui:VisualElement class="shield-fill" picking-mode="Ignore" /><ui:Label name="hp" class="bar-text" picking-mode="Ignore" /></ui:VisualElement>
+            <ui:Label name="state" class="state" picking-mode="Ignore" />
+            <ui:Label name="lost" class="lost" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:VisualElement class="slot" picking-mode="Ignore">
+            <ui:Button name="card" class="card" />
+            <ui:VisualElement class="bar" picking-mode="Ignore"><ui:VisualElement name="trail" class="trail" picking-mode="Ignore" /><ui:VisualElement name="fill" class="fill" picking-mode="Ignore" /><ui:VisualElement class="shield-fill" picking-mode="Ignore" /><ui:Label name="hp" class="bar-text" picking-mode="Ignore" /></ui:VisualElement>
+            <ui:Label name="state" class="state" picking-mode="Ignore" />
+            <ui:Label name="lost" class="lost" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:VisualElement class="slot" picking-mode="Ignore">
+            <ui:Button name="card" class="card" />
+            <ui:VisualElement class="bar" picking-mode="Ignore"><ui:VisualElement name="trail" class="trail" picking-mode="Ignore" /><ui:VisualElement name="fill" class="fill" picking-mode="Ignore" /><ui:VisualElement class="shield-fill" picking-mode="Ignore" /><ui:Label name="hp" class="bar-text" picking-mode="Ignore" /></ui:VisualElement>
             <ui:Label name="state" class="state" picking-mode="Ignore" />
             <ui:Label name="lost" class="lost" picking-mode="Ignore" />
         </ui:VisualElement>
@@ -55,6 +87,10 @@
         <ui:VisualElement name="tip" class="tip away" picking-mode="Ignore">
             <ui:VisualElement class="tip-tail" picking-mode="Ignore" />
             <ui:Label name="tip-text" class="tip-text" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:VisualElement name="boss-tip" class="tip boss-tip away" picking-mode="Ignore">
+            <ui:VisualElement class="tip-tail" picking-mode="Ignore" />
+            <ui:Label name="boss-tip-text" class="tip-text" picking-mode="Ignore" />
         </ui:VisualElement>
     </ui:VisualElement>
 </ui:UXML>

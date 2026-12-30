@@ -28,7 +28,7 @@
 .action:hover:enabled, .action:focus, .action.selected { background-color: rgba(0,0,0,0); border-color: #E3BC62; translate: 0 -10px; }
 .action:disabled { opacity: 0.4; }
 .action-icon { width: 104px; height: 104px; background-image: url("../Art/IconDamage.png"); }
-.action-title { height: 45px; font-size: 23px; color: #24150D; }
+.action-title { height: 45px; font-size: 21px; color: #24150D; }
 .action-range { height: 45px; font-size: 44px; color: #EBDDB8; }
 .action-wait { height: 24px; font-size: 21px; color: #D9B25A; }
 .action.shield, .action.shieldall { background-image: url("../Art/MoveShield.png"); }
@@ -37,10 +37,35 @@
 .action.shieldall .action-icon { background-image: url("../Art/IconShieldAll.png"); }
 .action.heal .action-icon { background-image: url("../Art/IconHeal.png"); }
 
+/* Rewards after a boss */
+.reward { width: 300px; height: 400px; margin: 0 16px; padding: 24px 20px; background-color: #EBDDB8; border-width: 5px; border-color: #B08C48; border-radius: 12px; transition-property: translate; transition-duration: 0.12s; }
+.reward:hover:enabled, .reward:focus, .reward.selected { background-color: #F6ECCF; border-color: #7A1A16; translate: 0 -10px; }
+.reward-kind { font-size: 24px; color: #7A1A16; }
+.reward-title { font-size: 38px; color: #24150D; }
+.reward-text { flex-grow: 1; font-size: 26px; color: #24150D; white-space: normal; }
+
+/* Choosing characters or rewards: a dark curtain over the table, the choices in the middle, the text above them */
+.curtain { position: absolute; left: -2000px; right: -2000px; top: -2000px; bottom: -2000px; background-color: #000000; opacity: 0; transition-property: opacity; transition-duration: 0.4s; }
+.screen.draft .curtain, .screen.reward-stage .curtain { opacity: 0.75; }
+/* Only the table shows through the curtain */
+.screen.draft .boss-card, .screen.draft .boss-bar, .screen.draft .boss-info, .screen.draft .turn, .screen.draft .boss-tip,
+.screen.reward-stage .boss-card, .screen.reward-stage .boss-bar, .screen.reward-stage .boss-info, .screen.reward-stage .turn, .screen.reward-stage .boss-tip { visibility: hidden; }
+.screen.draft .message, .screen.reward-stage .message { top: 70px; color: #EBDDB8; text-shadow: 0 0 0 #000000; }
+.screen.draft .hand { top: 320px; transition-property: translate; transition-duration: 0.2s; }
+.screen.draft.inspecting .hand { translate: 0 -160px; }
+/* The whole card is visible here, so its HP plate sits lower */
+.screen.draft .slot .bar { top: 374px; }
+.screen.draft .actions { top: 660px; }
+.screen.draft .tip { top: 670px; }
+.screen.reward-stage #rewards { top: 220px; height: 400px; }
+
 /* Bubble beside the move cards, clear of the boss HP */
 .tip { position: absolute; left: 1282px; top: 410px; width: 400px; padding: 14px 18px; background-color: #EBDDB8; border-width: 4px; border-color: #B08C48; border-radius: 12px; transition-property: opacity; transition-duration: 0.12s; }
 .tip-tail { position: absolute; left: -14px; top: 60px; width: 22px; height: 22px; rotate: 45deg; background-color: #EBDDB8; border-left-width: 4px; border-bottom-width: 4px; border-color: #B08C48; }
 .tip-text { font-size: 26px; white-space: normal; }
+/* Beside the boss card, below the turn plate */
+.boss-tip { left: 1200px; top: 116px; width: 670px; }
+.boss-tip .tip-text { -unity-text-align: upper-left; }
 
 /* Hand: upright cards side by side, their lower edge below the screen edge */
 .hand { position: absolute; left: 0; right: 0; top: 752px; flex-direction: row; justify-content: center; }
@@ -68,7 +93,12 @@
 /* Lost HP: stays for a moment behind the red bar, then drains */
 .trail { position: absolute; left: 0; top: 0; bottom: 0; background-color: #E2CE9A; }
 .fill { position: absolute; left: 0; top: 0; bottom: 0; background-color: #7C1D1A; }
+/* Shield: starts where the HP ends */
+.shield-fill { position: absolute; top: 0; bottom: 0; background-color: #2F6FA8; }
 .bar-text { position: absolute; left: 0; right: 0; top: 0; bottom: 0; font-size: 28px; color: #F3E7C6; text-shadow: 1px 1px 2px #000000; }
 
 .restart { position: absolute; top: 516px; left: 790px; width: 340px; height: 92px; margin: 0; font-size: 42px; color: #EBDDB8; background-color: #2C1C15; border-width: 5px; border-color: #B08C48; border-radius: 6px; }
+/* Beside the die, while a token can still roll it again */
+.reroll { left: 400px; }
+.keep { left: 1180px; }
 .restart:hover, .restart:focus { background-color: #5E1815; }

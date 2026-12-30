@@ -1,4 +1,5 @@
 using System;
+using System.Linq;
 using UnityEngine;
 
 /// <summary>What a boss move does. "One card" is a random living card unless the effect says otherwise.</summary>
@@ -117,4 +118,42 @@ public class BossData : ScriptableObject
     public float dieMax;
     [Tooltip("Damage multiplier once HP has reached half.")]
     public int rageFactor;
+
+    /// <summary>What a move does, for the player. A raging boss shows its raised damage.</summary>
+    public string Describe(BossMove m, bool raging)
+    {
+        string damage = Range(m.damage, raging ? rageFactor : 1);
+        string hit = $"{(m.hitsAll ? "Tüm kartlara" : "Rastgele bir karta")} {damage} hasar.";
+        string text = m.effect switch
+        {
+            BossEffect.Hit => hit,
+            BossEffect.Stun => $"{hit} Canı azalan kart {m.turns} tur oynanamaz.",
+            BossEffect.ShieldThrow => $"{hit} Kule Kalkanı {m.turns} tur elinde olmaz.",
+            BossEffect.Duel => $"{hit} {m.turns} tur diğer kartlar yarım hasar verir.",
+            BossEffect.Disarm => $"{hit} Kartın son kullandığı hamle {m.turns} tur kilitlenir.",
+            BossEffect.Bet => $"Rastgele bir karta vurur. Bahsi kazanırsan {m.amount}, kaybedersen {damage} hasar.",
+            BossEffect.Pawn => $"Rastgele bir karttan {damage} can rehin alır. Sonraki bahsi kazanırsan geri verir, kaybedersen kendi canına ekler.",
+            BossEffect.DoubleOrNothing => $"Bu tur vurmaz. Sonraki bahsi kazanırsan kendisi {m.amount} hasar yer, kaybedersen tüm kartların {m.damage} hasar alır.",
+            BossEffect.Drain => $"{hit} Kartın kaybettiği can boss'u iyileştirir.",
+            BossEffect.StopRegen => $"Tüm kartlara {damage} hasar. Boss bu tur dahil {m.turns} tur can yenilemez.",
+            BossEffect.Mimic => $"Saldırdıysan aynı güçle vurur, en az {damage} hasar. Kalkan veya iyileştirme kullandıysan onu da kopyalar ve {damage} hasar verir.",
+            BossEffect.Twin => $"{m.amount} canlı cam kopya çıkarır. Kopya her tur rastgele bir karta {damage} hasar verir, saldırılarını önce o karşılar.",
+            BossEffect.Prison => $"O tur oynadığın karta {damage} hasar. Kart {m.turns} tur oynanamaz.",
+            BossEffect.Curse => $"{hit} Vurduğu karta {m.amount} damga koyar.",
+            BossEffect.BurstMarks => $"Her damga kendi kartına {damage} hasar verir, sonra silinir.",
+            BossEffect.ClockSpear => $"{hit} Geçen her saat için {m.amount} hasar daha.",
+            BossEffect.ClockForward => $"{hit} Saat fazladan {m.amount} ilerler.",
+            BossEffect.Hourglass => $"{hit} Kartı {m.turns} tur içinde oynamazsan {m.amount} hasar daha alır.",
+            BossEffect.Rake => $"Canı en az olan karta {damage} hasar. Kart ölürse boss {m.amount} can kazanır.",
+            BossEffect.Champion => "Şunlardan birini yapar:" + string.Concat(champions.Select(c => $"\n- {c.title}: {Describe(c, raging)}")),
+            BossEffect.Restock => $"Boss {Range(m.amount, 1)} can kazanır.",
+            _ => throw new ArgumentOutOfRangeException(nameof(m), m.effect, "No text for this effect"),
+        };
+        return m.maxUses > 0 ? $"{text} Savaşta en çok {m.maxUses} kez." : text;
+    }
+
+    // The house die changes the power of every move.
+    string Range(int power, int factor) => dieMax > 0
+        ? $"{Battle.Round(power * dieMin) * factor}-{Battle.Round(power * dieMax) * factor}"
+        : $"{power * factor}";
 }

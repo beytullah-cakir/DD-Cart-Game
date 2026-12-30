@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: CardGame::BossData
   title: "Saat\u00E7i"
   art: {fileID: 2800000, guid: b094c143de00982428bed273d50f1cf2, type: 3}
-  maxHp: 140
+  maxHp: 160
   rule: "Gece yar\u0131s\u0131 olunca ko\u015Fu biter. Bir turda 20 veya daha \u00E7ok hasar verirsen o tur saat ilerlemez."
   moves:
   - title: "Akrep M\u0131zra\u011F\u0131"

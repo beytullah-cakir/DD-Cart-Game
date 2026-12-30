@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a43c64b93fdd85b4e90eede276e29609, type: 3}
+  m_Name: Elf
+  m_EditorClassIdentifier: CardGame::CardData
+  title: Elf
+  art: {fileID: 2800000, guid: d8aacf4b51e4c7944adf2f27b57b338a, type: 3}
+  maxHp: 45
+  diceCurve:
+  - 0.5
+  - 0.7
+  - 0.9
+  - 1.1
+  - 1.3
+  - 1.6
+  moves:
+  - title: Can Oku
+    icon: {fileID: 2800000, guid: 32ffc9769900bbd4b9250fe379a53a26, type: 3}
+    kind: 0
+    power: 7
+    effect: 2
+    amount: 7
+    turns: 0
+    cooldown: 0
+  - title: "Sarma\u015F\u0131k"
+    icon: {fileID: 2800000, guid: 27ecb05b5c13ef04ab1f21457493692e, type: 3}
+    kind: 0
+    power: 5
+    effect: 3
+    amount: 5
+    turns: 0
+    cooldown: 0
+  - title: "Avc\u0131 \u0130\u015Fareti"
+    icon: {fileID: 2800000, guid: 67644021169cd1e4898c778018ca123e, type: 3}
+    kind: 0
+    power: 5
+    effect: 4
+    amount: 50
+    turns: 0
+    cooldown: 2

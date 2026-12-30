@@ -6,7 +6,7 @@
 
 ## Var olan ve olmayan
 
-- **Var:** tek savaş sahnesi, sırayla 8 boss ve özel kuralları, 6 karakter ve 18 güç, koşu başında takım seçimi (3 adaydan 1'i, 3 kez), boss sonrası %30 toparlanma ve 3 ödülden 1'i (16 ödül), en fazla 5 kartlık deste, d20, kazanma/kaybetme, "Yeni koşu" düğmesi.
+- **Var:** tek savaş sahnesi, sırayla 8 boss ve özel kuralları, 6 karakter ve 18 güç, koşu başında takım seçimi (3 adaydan 1'i, 3 kez), boss sonrası %30 toparlanma ve 3 ödülden 1'i (16 ödül), en fazla 5 kartlık deste, savaştan önce boss konuşması, d20, kazanma/kaybetme, "Yeni koşu" düğmesi.
 - **Yok:** boss'a özel arenalar, coin, kalıcı açılımlar, kayıt, hikaye, ses, menü.
 
 ## Taslaktan sapmalar (kullanıcı kararları)
@@ -18,6 +18,7 @@
 | Kart yüzü | Can ve zar riski ikonu | Yalnızca resim; isim ve zar profili yok. Can çubuğu resmin alt kısmında (boss kartında da aynı). Kalkan, çubukta candan sonra gelen mavi alandır |
 | Hamleler | En altta | Ortada kart olarak: ikon, ad, güç aralığı, bekleme. Fareyle üzerine gelince hamlelerin sağında ne yaptığını anlatan baloncuk açılır |
 | Kart ve ödül seçimi | Yok | Masa yarı saydam siyahla kararır, boss ve yazıları gizlenir, seçenekler ortada. Kartlar yukarıdan uçarak gelir; seçilen aşağı, diğerleri yukarı gider. Boss yenilince ödüller kendiliğinden gelir |
+| Boss konuşması | Yok | Kartlar gelince boss sağda büyük görünür, sözleri alttaki kutuda harf harf akar. Ekrana ilk tıklama metni tamamlar, ikincisi savaşı başlatır |
 | Zar görünümü | Hep ortada | Yalnızca hamle çözülürken görünür |
 | Tema | Kumarhane, lacivert/mor ve altın | Gotik: parşömen masa, gravür kartlar, kırmızı can çubuğu, Grenze Gotisch yazı tipi |
 | El | Yan yana | Yan yana ve dik, alt kısmı ekran dışında. Seçilen kart altın çerçeveli, diğerleri karartılmış |
@@ -47,7 +48,7 @@ Ayrıntılar `design/gdd/run-rewards.md` dosyasında. Bölüm 2'deki "Koşu yap�
 
 ## Kararlaştırılan, oyunda henüz olmayan
 
-- **Hikaye** (`design/narrative/story.md`): Salonun Sahibi 6 kahramanın her birinden bir şey çaldı. Her boss savaştan önce bir kere konuşur, son boss'tan sonra takımdaki kahramanların finali gösterilir.
+- **Hikaye** (`design/narrative/story.md`): Salonun Sahibi 6 kahramanın her birinden bir şey çaldı. Boss konuşmaları oyunda; açılış metni, kahraman hikayeleri ve finaller henüz yok. Son boss'tan sonra takımdaki kahramanların finali gösterilir.
 - **Ana menü:** Yeni koşu, Kartlar, Çıkış. Kartlar bölümünde açık bir kahraman seçilince hikayesi, canı, zarı ve güçleri görünür. Kapalı kahraman siluet olarak durur ve nasıl açılacağı yazar.
 - **Kahraman açma** (`design/gdd/run-rewards.md`): 4 kahraman açık başlar, 2'si boss yenince açılır. Bunun için kayıt sistemi gerekir.
 
@@ -63,8 +64,8 @@ Sıra: Taş Golem (140 can), Kalkanlı Şövalye (95), Kumarbaz (140), Yenilenen
 
 ## Açık sorunlar
 
-- **Denge insanla denenmedi:** boss'lar simülasyonla ayarlandı. Ödülü makul seçen simüle oyuncu koşuların %16'sını, rastgele seçen %7'sini bitiriyor; koşudaki kazanma oranı Taş Golem'de %93'ten Salonun Sahibi'nde %65'e iniyor (`design/gdd/boss-battles.md`).
-- Testler: son kayıt 108/108 geçiyor. `Balance_SensiblePlayerFinishesSomeRuns` dengeyi tam koşuyla korur: makul simüle oyuncu koşuların %10-20'sini bitirmeli (ölçülen %17), yalnız saldırandan (%13) fazla bitirmeli, rastgele hamle yapan %1'in altında kalmalı (%0).
+- **Denge insanla denenmedi:** boss'lar simülasyonla ayarlandı. Ödülü makul seçen simüle oyuncu koşuların %16'sını, rastgele seçen %7'sini bitiriyor; koşudaki kazanma oranı Taş Golem'de %93'ten Salonun Sahibi'nde %64'e iniyor (`design/gdd/boss-battles.md`).
+- Testler: son kayıt 109/109 geçiyor. `Balance_SensiblePlayerFinishesSomeRuns` dengeyi tam koşuyla korur: makul simüle oyuncu koşuların %10-20'sini bitirmeli (ölçülen %17), yalnız saldırandan (%13) fazla bitirmeli, rastgele hamle yapan %1'in altında kalmalı (%0).
 - **Savunma az işe yarıyor:** ilk üç boss'ta yalnız saldıran oyuncu, düşünen oyuncudan en çok 3 puan geride.
 - Simüle oyuncu Kışkırtma'yı hiç, Avcı İşareti'ni neredeyse hiç, Lanet'i nadiren seçiyor.
 - Henüz oyuncu testi yapıldığına dair kayıt yok. Başarı ölçütü: 10 kişiden en az 6'sı kendiliğinden ikinci koşuya başlar.

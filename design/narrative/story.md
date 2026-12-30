@@ -1,6 +1,6 @@
 # Hikaye
 
-Durum (30 Ara 2026): **iskelet, kahraman hikayeleri ve finaller onaylandı. Boss konuşmaları taslak. Hiçbiri oyunda yok.**
+Durum (30 Ara 2026): **iskelet, kahraman hikayeleri ve finaller onaylandı. Boss konuşmaları oyunda, metinleri taslak. Gerisi henüz oyunda yok.**
 
 Kesinlik düzeyi: İskelet ve Kahramanlar **Established**, Boss konuşmaları **Provisional**.
 
@@ -36,19 +36,20 @@ Her boss, savaşı başlamadan önce takımı birkaç cümleyle tehdit eder. Son
 ```text
 +--------------------------------------------------+
 |                                                  |
-|   (savaş sahnesi arkada, karartılmış)   [ BOSS ] |
+|   (masa arkada, karartılmış)            [ BOSS ] |
 |                                         [büyük ] |
-|  [ Boss adı ]                           [resmi ] |
+|                                       [Boss adı] |
 | +----------------------------------------------+ |
 | | Boss'un sözleri                              | |
-| |                                      devam > | |
+| |                       Devam etmek için tıkla | |
 | +----------------------------------------------+ |
-|                    [ Geç ]                       |
 +--------------------------------------------------+
 ```
 
-- Boss'un büyük resmi sağda, sözleri altta geniş bir panelde. Boss'un adı panelin üst kenarında bir şeritte.
-- Tıklayınca konuşma biter ve tur başlar. "Geç" düğmesi konuşmayı hemen kapatır.
+- Boss'un büyük resmi sağda, sözleri altta geniş bir panelde. Boss'un adı resmin altında, panelin üst kenarında bir şeritte.
+- Kartlar masaya geldikten sonra açılır. Sözler harf harf akar (saniyede 35 harf).
+- Ekranın herhangi bir yerine ilk tıklama metni tamamlar, ikincisi konuşmayı kapatır ve tur başlar. Ayrı "Geç" düğmesi yok.
+- Oyundaki metinler `Assets/Data` içindeki boss dosyalarında, `speech` alanında.
 - Yerleşim kullanıcının gönderdiği örnek ekrandan alındı. Renk, yazı tipi ve çerçeve oyunun gotik stilinde kalır.
 
 ### Metinler (taslak)

@@ -98,7 +98,7 @@ Oyuncu her masada başka bir ev sahibinin oyununu çözer. "Kaç vurdu" değil, 
 | --- | --- | --- |
 | Krupiye Küreği | Canı en az karta 16 hasar. Kart ölürse boss 15 can yeniler | %45 |
 | Eski Şampiyonlar | Rastgele biri: Deprem (herkese 6), Et Koparma (12, iyileşir), Lanetli Sikke (12 ve 1 damga) | %35 |
-| Kasadan Çek | 15 can yeniler. Savaşta en fazla 2 kez, üst üste gelmez | %20 |
+| Kasadan Çek | 15 can yeniler. Savaşta en fazla 2 kez, üst üste gelmez, canı doluyken seçilmez | %20 |
 
 ## 4. Formulas
 
@@ -138,7 +138,7 @@ Hepsi boss dosyasındadır, kod değişmez: can, hamle hasarı, ikinci sayı, s�
 | Ayna | %74 | %64 | %80 |
 | Lanetçi | %66 | %60 | %76 |
 | Saatçi | %41 | %36 | %75 |
-| Salonun Sahibi | %29 | %14 | %65 |
+| Salonun Sahibi | %28 | %14 | %64 |
 
 Tam canla oran hızlı düşer, çünkü takım koşu boyunca ödüllerle güçlenir. Asıl zorluk eğrisi "Koşuda" sütunudur. Yeniden ayarlarken hedef: bu sütun sırayla düşsün, ödülü makul seçen simüle oyuncu koşuların %10-20'sini bitirsin. Bunu `Balance_SensiblePlayerFinishesSomeRuns` testi denetler.
 

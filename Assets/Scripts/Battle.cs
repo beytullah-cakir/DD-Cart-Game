@@ -257,8 +257,8 @@ public class Battle
         switch (m.effect)
         {
             case BossEffect.ShieldThrow: return OpenTurns == 0;
-            case BossEffect.DoubleOrNothing:
-            case BossEffect.Restock: return LastMove != m;
+            case BossEffect.DoubleOrNothing: return LastMove != m;
+            case BossEffect.Restock: return LastMove != m && BossHp < Boss.maxHp;
             case BossEffect.Twin: return TwinHp == 0;
             case BossEffect.BurstMarks: return Cards.Where(c => c.Alive).Sum(c => c.Marks) >= 2;
             case BossEffect.ClockForward: return HoursLeft - 1 - m.amount > 0;

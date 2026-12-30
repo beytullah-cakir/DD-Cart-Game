@@ -390,8 +390,21 @@ public class BattleTests
     public void Restock_StopsAfterItsUsesAndNeverRepeats()
     {
         var b = BossBattle(Boss(BossEffect.Hit), d => { d.moves = new[] { Boss(BossEffect.Hit), Boss(BossEffect.Restock, 0, 20) }; d.moves[0].weight = 0; d.moves[1].maxUses = 2; });
+        b.Play(0, 0, 0, 20); b.Play(0, 0, 0, 20); b.Play(0, 0, 0, 20); // room for both heals
         var used = Enumerable.Range(0, 6).Select(_ => { b.BossTurn(); return b.LastMove.effect == BossEffect.Restock; }).ToArray();
         CollectionAssert.AreEqual(new[] { true, false, true, false, false, false }, used);
+    }
+
+    [Test]
+    public void Restock_WaitsUntilTheBossIsHurt()
+    {
+        var b = BossBattle(Boss(BossEffect.Hit), d => { d.moves = new[] { Boss(BossEffect.Hit), Boss(BossEffect.Restock, 0, 20) }; d.moves[0].weight = 0; });
+        b.BossTurn();
+        Assert.AreEqual(BossEffect.Hit, b.LastMove.effect);
+        b.Play(0, 0, 0, 1);
+        b.BossTurn();
+        Assert.AreEqual(BossEffect.Restock, b.LastMove.effect);
+        Assert.AreEqual(100, b.BossHp);
     }
 
     // --- Card powers. Same dice: roll 1 is half of the base, roll 20 is double.

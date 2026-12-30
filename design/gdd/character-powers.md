@@ -1,6 +1,6 @@
 # Karakterler ve güçleri
 
-6 karakter, 18 güç. Durum (29 Ara 2026): **güçler seçildi, oyunda henüz yok ve dengesi denenmedi.** Oyundaki 3 kart hâlâ eski hamleleri kullanıyor (bkz. `design/game-overview.md`, "Kartlar"). Aynı tablo Miro'da 12. çerçevede.
+6 karakter, 18 güç. Durum (30 Ara 2026): **hepsi oyunda çalışıyor, denge ayarlanmadı.** Sayıların kaynağı `Assets/Data/*.asset`, kuralların kaynağı `Assets/Scripts/Battle.cs`. Aynı tablo Miro'da 12. çerçevede.
 
 ## 1. Overview
 
@@ -21,14 +21,14 @@ Her karakterin canı, zar aralığı ve 3 gücü vardır. Her karakterde bekleme
 
 Bekleme: güç kullanıldıktan sonra kaç tur kullanılamaz. "Aralık" en düşük ve en yüksek zardaki gerçek değerdir.
 
-| Karakter | Can | Zar katsayısı |
-| --- | --- | --- |
-| Şövalye | 60 | x0,8-1,3 |
-| Elf | 45 | x0,5-1,6 |
-| Soytarı | 40 | x0,2-2,2 |
-| Büyücü | 35 | x0,4-1,8 |
-| Cadı | 40 | x0,5-1,6 |
-| Barbar | 55 | x0,5-1,6 |
+| Karakter | Can | Zar katsayıları (düşük zardan yükseğe) | d20 ortalaması |
+| --- | --- | --- | --- |
+| Şövalye | 60 | 0,8 / 0,9 / 1,0 / 1,1 / 1,2 / 1,3 | x1,05 |
+| Elf | 45 | 0,5 / 0,7 / 0,9 / 1,1 / 1,3 / 1,6 | x1,01 |
+| Soytarı | 40 | 0,2 / 0,5 / 0,8 / 1,2 / 1,7 / 2,2 | x1,09 |
+| Büyücü | 35 | 0,4 / 0,6 / 0,9 / 1,1 / 1,4 / 1,8 | x1,02 |
+| Cadı | 40 | 0,5 / 0,7 / 0,9 / 1,1 / 1,3 / 1,6 | x1,01 |
+| Barbar | 55 | 0,5 / 0,6 / 0,8 / 1,1 / 1,4 / 1,6 | x0,99 |
 
 ### Şövalye
 
@@ -50,7 +50,7 @@ Bekleme: güç kullanıldıktan sonra kaç tur kullanılamaz. "Aralık" en düş
 
 | Güç | Etki | Aralık | Bekleme |
 | --- | --- | --- | --- |
-| Çifte Bıçak | 9 hasar. Zar 16 veya üstüyse aynı hasarı bir kez daha vurur | 2-40 | 0 |
+| Çifte Bıçak | 8 hasar. Zar 16 veya üstüyse aynı hasarı bir kez daha vurur | 2-36 | 0 |
 | Büyük Numara | 19 hasar | 4-42 | 2 |
 | Kışkırtma | 6 hasar. Boss'un sonraki turdaki tek hedefli vuruşu, seçilen karta gelir | 1-13 | 2 |
 
@@ -91,47 +91,63 @@ Bekleme: güç kullanıldıktan sonra kaç tur kullanılamaz. "Aralık" en düş
 - `güç = floor(temel güç x katsayı + 0,5)`. Hasar, kalkan, iyileştirme, zehir ve boss vuruşunu azaltma zarla değişir.
 - Zarla değişmeyenler: Kan Bedeli'nin 8 canı, Avcı İşareti'nin %50'si, Odaklan'ın 2 katı, süreler.
 - `Dikenli Zırh'ın geri vuruşu = min(kalkan, gelen hasar)`
+- `güçlendirilmiş saldırı = floor(temel güç x katsayı x Odaklan (2) x Avcı İşareti (1,5) + 0,5)`. Etkin olmayan çarpan 1 sayılır. Örnek: ikisiyle Meteor en yüksek zarda 24 x 1,8 x 3 = 130.
 
 ## 5. Edge Cases
-
-**Kararlaştırılanlar**
 
 - Barbar'ın 8 veya daha az canı varsa Kan Bedeli kullanılamaz.
 - Can Oku, iyileştirdiği karttan 1 Lanet Damgası siler.
 - Zehir hasarı, Yenilenen Canavar'ın 15 hasar eşiğine sayılır. Deri Değiştir Zehir'i ve işaretleri siler.
 - Taklit yalnız o tur gerçekleşen etkiyi kopyalar: Zehir'in sonraki turlarını ve düşmemiş Meteor'u kopyalamaz.
 - Lanet ve Sarmaşık, Ya Çift Ya Hiç cezasını da azaltır.
-
-**Açık, eklemeden önce karar ister**
-
-- Tüm kartlara gelen vuruşta Lanet ve Sarmaşık her karttan mı düşer?
-- Odaklan ve Avcı İşareti aynı saldırıda birleşir mi (x3)?
-- Avcı İşareti Zehir ve Meteor'a işler mi, işlerse atıldığı an mı, düştüğü an mı?
-- Meteor beklerken Büyücü ölürse Meteor düşer mi?
-- Kışkırtma'nın seçtiği kart ölürse ve Meydan Okuma ile çakışırsa kim hedef olur?
-- Kışkırtma ve Meydan Okuma, hedefini kendi seçen boss hamlelerini (Krupiye Küreği, Ayna Hapsi) çeker mi?
+- Boss tüm kartlara vurursa Lanet ve Sarmaşık'ın azaltması her karttan ayrı düşer.
+- Odaklan ve Avcı İşareti aynı saldırıda çarpılır (x3).
+- Avcı İşareti Meteor'a atıldığı an işler. Zehir'e işlemez, Zehir işareti harcamaz.
+- Meteor, Büyücü ölse de tam hasarla düşer. Son kart ölürse koşu o anda biter, havadaki Meteor kurtarmaz.
+- Kışkırtma ile Meydan Okuma aynı vuruşta çakışırsa son oynanan geçerlidir.
+- Kışkırtma'nın seçtiği kart ölürse etki düşer ve boss kendi hedefine vurur. O da ölmüşse yaşayan rastgele bir karta vurur.
+- Zehir ve Meteor, oyuncunun hamlesinden sonra, boss vurmadan önce işler. Zehir'in ilk vuruşu atıldığı turdadır.
+- Lanet ve Sarmaşık, cam kopyanın ve kum saatinin o turki hasarını da azaltır. Cam kopyanın vuruşu da çekilebilir.
+- Cam kopya, Kule Kalkanı ve çalınan kalkan; Zehir, Meteor ve dikenlerin hasarını da önce karşılar.
+- Taklit, Zehir ve Lanet için en az hasarıyla (16) vurur. Güçlerin yan etkilerini kopyalamaz.
+- Düello, Zehir ve Meteor'u atıldığı an yarıya indirir.
+- Çifte Bıçak'ın 16 eşiği damga cezasından sonraki zara bakar.
+- Dikenler boss'u kendi sırasında öldürebilir; o anda oyuncu kazanır.
+- Kışkırtma ve Meydan Okuma, Krupiye Küreği ile Ayna Hapsi'ni de çeker. Hamlenin yan etkileri de yeni hedefe geçer.
 
 ## 6. Dependencies
 
 - **Boss savaşları** (`design/gdd/boss-battles.md`): boss özel kuralları bu güçlerle etkileşir.
 - **Zar:** d20 ve katsayı eğrisi.
-- **Oyunda hazır etki türü:** Kılıç, Ağır Darbe, Büyük Numara, Kıvılcım. Diğer 14 güç yeni kod ister.
-- **Deste:** 3 kartla başlar, 1. boss'tan sonra 4, 2. boss'tan sonra 5 kart olur. Oyunda henüz yok.
+- **Koşu ve ödüller** (`design/gdd/run-rewards.md`): deste 3 kartla başlar, Yeni Kart ödülüyle en fazla 5 karta çıkar. Ödüller can, güç ve zar katsayılarını değiştirir. Hepsi oyunda.
 
 ## 7. Tuning Knobs
 
 - Can, temel güç, bekleme, 6 değerlik zar eğrisi, süreler ve eşikler (Çifte Bıçak 16, Son Koz yarı can).
-- Şövalye, Elf ve Soytarı'nın eğrisi oyundaki kartlarla aynıdır. **Büyücü, Cadı ve Barbar'ın ara değerleri henüz seçilmedi**, yalnız uçları belli.
+- Şövalye, Elf ve Soytarı'nın eğrisi oyundaki kartlarla aynıdır. Cadı'nınki Elf ile aynıdır. Barbar'ın ortalaması bilerek en düşüktür, çünkü Kan Bedeli beklemesiz 20 hasar verir.
+- Riskli kart ortalamada üstün değildir, temel gücü düşük tutulur: Çifte Bıçak ortalama 12,5, Kılıç 12,6; Büyük Numara 20,7, Ağır Darbe 21,0.
+
+**Ölçüm (30 Ara 2026):** 20 farklı takım, her boss'a tam canla, boss başına 200 savaş. Simüle oyuncu boss'un özel kurallarını hesaba katmaz ve Kışkırtma, Odaklan, Avcı İşareti'nin değerini tahminle biçer; bu üçünün payı kesin sonuç değildir.
+
+| Karakter | Kazanma | Seçilen güçler |
+| --- | --- | --- |
+| Şövalye | %80 | Kılıç %19, Dikenli Zırh %16, Ağır Darbe %65 |
+| Elf | %62 | Can Oku %86, Sarmaşık %14, Avcı İşareti %0 |
+| Soytarı | %68 | Çifte Bıçak %19, Büyük Numara %81, Kışkırtma %0 |
+| Büyücü | %75 | Kıvılcım %23, Odaklan %51, Meteor %26 |
+| Cadı | %63 | Kara İğne %39, Zehir %57, Lanet %3 |
+| Barbar | %70 | Kan Bedeli %33, Meydan Okuma %7, Son Koz %60 |
 
 **İlk bakılacak riskler**
 
 - Takım kırılgan: iyileştirme yalnız Can Oku'nda.
 - Dikenli Zırh, boss başka karta vurursa boşa gider. Tek kart kalınca çok güçlü olabilir.
 - Kan Bedeli beklemesiz 20 hasar verir. Bedeli az kalırsa diğer hamleleri gereksiz kılar.
+- Odaklan, Avcı İşareti ve Meteor birlikte en çok 130 vurur. Fazla gelirse önce Meteor'un 24'ü düşürülür.
 
 ## 8. Acceptance Criteria
 
-- [ ] 18 gücün her birinin otomatik testi geçer.
-- [ ] Her karakterin her tur kullanabileceği bir saldırısı vardır (can yetmediği için kapanan Kan Bedeli dahil denenir).
+- [x] 18 gücün her birinin otomatik testi geçer.
+- [x] Her karakterin her tur kullanabileceği bir saldırısı vardır (can yetmediği için kapanan Kan Bedeli dahil denenir).
 - [ ] Simülasyonda hiçbir güç neredeyse hiç seçilmeyen ya da hep seçilen hamle değildir.
 - [ ] 6 karakterin güçleriyle 8 boss'un hiçbiri imkansız değildir.

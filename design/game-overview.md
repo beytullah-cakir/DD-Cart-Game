@@ -1,22 +1,23 @@
 # Kart oyunu: oyunun tamamı
 
-İki bölüm var. **Bölüm 1** oyunun bugünkü gerçek halidir (29 Ara 2026, koddan ve veriden okundu). **Bölüm 2** hedef tasarımın taslağıdır, olduğu gibi alındı. Çeliştikleri yerde Bölüm 1 geçerlidir. Kurallar, sayılar veya kapsam değişince bu dosya da güncellenir.
+İki bölüm var. **Bölüm 1** oyunun bugünkü gerçek halidir (30 Ara 2026, koddan ve veriden okundu). **Bölüm 2** hedef tasarımın taslağıdır, olduğu gibi alındı. Çeliştikleri yerde Bölüm 1 geçerlidir. Kurallar, sayılar veya kapsam değişince bu dosya da güncellenir.
 
 # Bölüm 1: Bugünkü durum
 
 ## Var olan ve olmayan
 
-- **Var:** tek savaş sahnesi, sırayla 8 boss ve özel kuralları, 3 sabit kart, 9 hamle, d20, kazanma/kaybetme, "Sıradaki boss" ve "Yeni koşu" düğmeleri.
-- **Yok:** boss'a özel arenalar, kart seçimi, deste büyütme, 6 karakterin yeni güçleri (`design/gdd/character-powers.md`), coin, kalıcı açılımlar, kayıt, hikaye, ses, menü.
+- **Var:** tek savaş sahnesi, sırayla 8 boss ve özel kuralları, 6 karakter ve 18 güç, koşu başında takım seçimi (3 adaydan 1'i, 3 kez), boss sonrası %30 toparlanma ve 3 ödülden 1'i (16 ödül), en fazla 5 kartlık deste, d20, kazanma/kaybetme, "Yeni koşu" düğmesi.
+- **Yok:** boss'a özel arenalar, coin, kalıcı açılımlar, kayıt, hikaye, ses, menü.
 
 ## Taslaktan sapmalar (kullanıcı kararları)
 
 | Konu | Taslak | Bugün |
 | --- | --- | --- |
-| Boss niyeti | Önceden gösterilir | Gizli. Vuruştan sonra alınan hasar gösterilir |
+| Boss niyeti | Önceden gösterilir | Gizli. Vuruştan sonra alınan hasar gösterilir. Fareyle boss kartının üzerine gelince yapabileceği tüm hamleler okunur, sıradaki belli edilmez |
 | Zar | 6 yüzlü | 3D d20. Altı katsayı, 1-20 arasına doğrusal yayılır |
-| Kart yüzü | Can ve zar riski ikonu | Yalnızca resim; isim ve zar profili yok. Can çubuğu resmin alt kısmında (boss kartında da aynı) |
+| Kart yüzü | Can ve zar riski ikonu | Yalnızca resim; isim ve zar profili yok. Can çubuğu resmin alt kısmında (boss kartında da aynı). Kalkan, çubukta candan sonra gelen mavi alandır |
 | Hamleler | En altta | Ortada kart olarak: ikon, ad, güç aralığı, bekleme. Fareyle üzerine gelince hamlelerin sağında ne yaptığını anlatan baloncuk açılır |
+| Kart ve ödül seçimi | Yok | Masa yarı saydam siyahla kararır, boss ve yazıları gizlenir, seçenekler ortada. Kartlar yukarıdan uçarak gelir; seçilen aşağı, diğerleri yukarı gider. Boss yenilince ödüller kendiliğinden gelir |
 | Zar görünümü | Hep ortada | Yalnızca hamle çözülürken görünür |
 | Tema | Kumarhane, lacivert/mor ve altın | Gotik: parşömen masa, gravür kartlar, kırmızı can çubuğu, Grenze Gotisch yazı tipi |
 | El | Yan yana | Yan yana ve dik, alt kısmı ekran dışında. Seçilen kart altın çerçeveli, diğerleri karartılmış |
@@ -24,49 +25,51 @@
 ## Tur kuralları
 
 1. Boss saldırısını ve hedefini gizlice seçer.
-2. Oyuncu yaşayan bir kart ve bir hamle seçer. Tek hedefli kalkan ve iyileştirme için yaşayan bir hedef kart da seçer (kendisi olabilir).
-3. d20 atılır, hamle uygulanır. Boss'un canı biterse oyuncu kazanır, boss vurmaz.
+2. Oyuncu yaşayan bir kart ve bir hamle seçer. Kışkırtma için yaşayan bir hedef kart da seçer (kendisi olabilir).
+3. d20 atılır, hamle uygulanır. Sonra zamanı gelen Meteor düşer, Zehir vurur. Boss'un canı biterse oyuncu kazanır, boss vurmaz.
 4. Boss vurur, tüm kalkanlar silinir, beklemeler 1 azalır.
-5. Tüm kartlar ölürse koşu kaybedilir ve ilk boss'a dönülür. Boss ölürse sıradaki gelir, kartlar tam canla başlar (varsayım, onay bekliyor). Son boss ölürse oyun biter.
+5. Tüm kartlar ölürse koşu kaybedilir ve ilk boss'a dönülür. Boss ölürse kartlar toparlanır, oyuncu bir ödül seçer ve sıradaki boss gelir. Son boss ölürse oyun biter.
 
-- `güç = floor(temel güç × katsayı + 0,5)`
+- `güç = floor(temel güç × katsayı + 0,5)`. Ödüller bu çarpıma katılır, yuvarlama en sonda yapılır.
 - `alınan hasar = min(can, max(0, boss hasarı - kalkan))`. Kalkan tek tur sürer.
-- İyileştirme azami canı geçmez. Ölü kart oynanamaz, hedef olamaz, diriltilemez.
+- İyileştirme azami canı geçmez. Ölü kart oynanamaz, hedef olamaz, savaşta diriltilemez; boss yenilince döner.
 - Normal hamleler her tur oynanabilir. Özel hamle kullanıldıktan sonra 2 tur bekler.
-- Enerji/mana, zar yeniden atma ve şans dengeleyici yok.
+- Enerji/mana yok. Zar yalnız Yeniden Atma Jetonu ile yeniden atılır.
+
+## Koşu ve ödüller
+
+Ayrıntılar `design/gdd/run-rewards.md` dosyasında. Bölüm 2'deki "Koşu yapısı ve ilerleme" ile çeliştiği yerde bunlar geçerlidir.
+
+- Hasar sonraki boss'a taşınır. Boss yenilince yaşayanlar azami canın %30'u kadar iyileşir, ölenler %30 canla döner.
+- Her boss'tan sonra 1 can, 1 güç, 1 zar seçeneğinden biri alınır, bazen güç ya da zar yerine özel ödül çıkar. Havuzda 16 ödül var, etkileri yalnız o koşuda sürer.
+- Kart eklemek artık bir ödül seçeneği. Deste en fazla 5 kart, 1. ve 2. boss'tan sonra kesin kart verilmez.
+- Zarı yeniden atmak yalnız Yeniden Atma Jetonu ödülüyle olur.
+
+## Kararlaştırılan, oyunda henüz olmayan
+
+- **Hikaye** (`design/narrative/story.md`): Salonun Sahibi 6 kahramanın her birinden bir şey çaldı. Her boss savaştan önce bir kere konuşur, son boss'tan sonra takımdaki kahramanların finali gösterilir.
+- **Ana menü:** Yeni koşu, Kartlar, Çıkış. Kartlar bölümünde açık bir kahraman seçilince hikayesi, canı, zarı ve güçleri görünür. Kapalı kahraman siluet olarak durur ve nasıl açılacağı yazar.
+- **Kahraman açma** (`design/gdd/run-rewards.md`): 4 kahraman açık başlar, 2'si boss yenince açılır. Bunun için kayıt sistemi gerekir.
 
 ## Kartlar
 
-| Kart | Can | Katsayılar (düşük zardan yükseğe) | d20 ortalaması |
-| --- | --- | --- | --- |
-| Guardian (Nöbetçi), güvenilir | 60 | 0,8 / 0,9 / 1,0 / 1,1 / 1,2 / 1,3 | x1,05 |
-| Trickster, riskli | 40 | 0,2 / 0,5 / 0,8 / 1,2 / 1,7 / 2,2 | x1,09 |
-| Healer | 45 | 0,5 / 0,7 / 0,9 / 1,1 / 1,3 / 1,6 | x1,01 |
+6 karakter: Şövalye, Elf, Soytarı, Büyücü, Cadı, Barbar. Can, zar katsayıları, 18 gücün etkisi ve ölçümleri: `design/gdd/character-powers.md`. Sayıların kaynağı `Assets/Data/` içindeki kart dosyalarıdır.
 
-| Kart | Hamle | Tür | Temel güç | Aralık | Bekleme |
-| --- | --- | --- | --- | --- | --- |
-| Guardian | Kılıç | Hasar | 12 | 10-16 | 0 |
-| Guardian | Siper | Kalkan | 16 | 13-21 | 0 |
-| Guardian | Ağır Darbe | Hasar | 20 | 16-26 | 2 |
-| Trickster | Bıçak | Hasar | 11 | 2-24 | 0 |
-| Trickster | Aldatmaca | Kalkan | 10 | 2-22 | 0 |
-| Trickster | Büyük Numara | Hasar | 19 | 4-42 | 2 |
-| Healer | Asa | Hasar | 10 | 5-16 | 0 |
-| Healer | Şifa | İyileştirme | 12 | 6-19 | 0 |
-| Healer | Kutsal Kubbe | Tüm kartlara kalkan | 10 | 5-16 | 2 |
+18 gücün hepsinin kendi ikonu var (`Assets/Art/Moves`). Eski Guardian, Trickster ve Healer dosyaları duruyor ama oyunda kullanılmıyor.
 
 ## Boss'lar
 
-Sıra: Taş Golem (140 can), Kalkanlı Şövalye (110), Kumarbaz (160), Yenilenen Canavar (140), Ayna (170), Lanetçi (180), Saatçi (140), Salonun Sahibi (160). Hamleler, özel kurallar ve ölçülen kazanma oranları: `design/gdd/boss-battles.md`.
+Sıra: Taş Golem (140 can), Kalkanlı Şövalye (95), Kumarbaz (140), Yenilenen Canavar (105), Ayna (130), Lanetçi (145), Saatçi (160), Salonun Sahibi (135). Hamleler, özel kurallar ve ölçülen kazanma oranları: `design/gdd/boss-battles.md`.
 
 ## Açık sorunlar
 
-- **Denge bozuk:** bugünkü 3 kartla Taş Golem %99 kazanılıyor; Yenilenen Canavar, Ayna ve Salonun Sahibi %0. Oyun pratikte bitirilemez. Hedef (Golem için): ileriyi düşünen oyuncu %45-80 ve yalnız saldırandan en az 10 puan yüksek.
-- `Balance_LookAheadPlayerBeatsSimpleStyles` testi bu yüzden kırık (son kayıt: 36/37 test geçiyor).
-- Bıçak, Asa ve Aldatmaca neredeyse hiç en iyi hamle olmuyordu (niyet görünürken ölçüldü). Aday çözüm: oynanan kart 1 tur dinlenir. Karar verilmedi.
+- **Denge insanla denenmedi:** boss'lar simülasyonla ayarlandı. Ödülü makul seçen simüle oyuncu koşuların %16'sını, rastgele seçen %7'sini bitiriyor; koşudaki kazanma oranı Taş Golem'de %93'ten Salonun Sahibi'nde %65'e iniyor (`design/gdd/boss-battles.md`).
+- Testler: son kayıt 108/108 geçiyor. `Balance_SensiblePlayerFinishesSomeRuns` dengeyi tam koşuyla korur: makul simüle oyuncu koşuların %10-20'sini bitirmeli (ölçülen %17), yalnız saldırandan (%13) fazla bitirmeli, rastgele hamle yapan %1'in altında kalmalı (%0).
+- **Savunma az işe yarıyor:** ilk üç boss'ta yalnız saldıran oyuncu, düşünen oyuncudan en çok 3 puan geride.
+- Simüle oyuncu Kışkırtma'yı hiç, Avcı İşareti'ni neredeyse hiç, Lanet'i nadiren seçiyor.
 - Henüz oyuncu testi yapıldığına dair kayıt yok. Başarı ölçütü: 10 kişiden en az 6'sı kendiliğinden ikinci koşuya başlar.
 
-Taslağın sonundaki listeden bugünkü kodda yanıtlananlar: kalkan hasardan düşülür ve tek tur sürer; yalnız özel hamle bekler; oyuncu ve boss sırayla oynar; enerji yok. Diğerleri açık.
+Taslağın sonundaki listeden bugünkü kodda yanıtlananlar: kalkan hasardan düşülür ve tek tur sürer; yalnız özel hamle bekler; oyuncu ve boss sırayla oynar; enerji yok. Tasarımda kararlaştırılanlar: boss sayısı ve sırası, başlangıç kartları, yeniden atma, riskli kartın ortalaması (temel gücü düşük tutulur), hikaye.
 
 ## Teknik
 
@@ -77,7 +80,8 @@ Taslağın sonundaki listeden bugünkü kodda yanıtlananlar: kalkan hasardan d�
 | --- | --- |
 | `Assets/Scripts/Battle.cs` | Arayüzsüz savaş kuralları |
 | `Assets/Scripts/BattleView.cs` | Ekran, girdi, tur akışı; derlenmiş oyunda `playlog.txt` yazar |
-| `Assets/Scripts/CardData.cs`, `BossData.cs` | Kart ve boss ScriptableObject türleri |
+| `Assets/Scripts/Run.cs` | Arayüzsüz koşu kuralları: takım, toparlanma, ödüller |
+| `Assets/Scripts/CardData.cs`, `BossData.cs`, `RunData.cs` | Kart, boss ve koşu ScriptableObject türleri |
 | `Assets/Scripts/D20.cs` | Zar modeli ve atışı (karşılıklı yüzler 21 eder) |
 | `Assets/Scripts/HpBar.cs` | Can çubuğu, sarsıntı, kırmızı parlama |
 | `Assets/Data/*.asset` | Tüm denge sayıları (boss sırası sahnedeki `BattleView` bileşeninde) |

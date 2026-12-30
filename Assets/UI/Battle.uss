@@ -47,7 +47,8 @@
 /* Choosing characters or rewards: a dark curtain over the table, the choices in the middle, the text above them */
 .curtain { position: absolute; left: -2000px; right: -2000px; top: -2000px; bottom: -2000px; background-color: #000000; opacity: 0; transition-property: opacity; transition-duration: 0.4s; }
 .screen.draft .curtain, .screen.reward-stage .curtain { opacity: 0.75; }
-/* Only the table shows through the curtain */
+/* The small boss and its texts wait until the choice or the speech is over */
+.screen.speaking .boss-card, .screen.speaking .boss-bar, .screen.speaking .boss-info, .screen.speaking .turn, .screen.speaking .boss-tip,
 .screen.draft .boss-card, .screen.draft .boss-bar, .screen.draft .boss-info, .screen.draft .turn, .screen.draft .boss-tip,
 .screen.reward-stage .boss-card, .screen.reward-stage .boss-bar, .screen.reward-stage .boss-info, .screen.reward-stage .turn, .screen.reward-stage .boss-tip { visibility: hidden; }
 .screen.draft .message, .screen.reward-stage .message { top: 70px; color: #EBDDB8; text-shadow: 0 0 0 #000000; }
@@ -102,3 +103,15 @@
 .reroll { left: 400px; }
 .keep { left: 1180px; }
 .restart:hover, .restart:focus { background-color: #5E1815; }
+
+/* Boss speech before the first turn: one button over the whole window, so a click anywhere goes on */
+.speech, .speech:hover, .speech:active, .speech:focus { position: absolute; left: -2000px; right: -2000px; top: -2000px; bottom: -2000px; margin: 0; padding: 0; border-width: 0; border-radius: 0; background-color: rgba(0,0,0,0.6); }
+.speech { transition-property: opacity; transition-duration: 0.25s; }
+.speech.away { translate: 0 0; }
+.speech-stage { position: absolute; left: 2000px; top: 2000px; width: 1920px; height: 1080px; }
+.speech-boss { position: absolute; right: 150px; top: 24px; width: 500px; height: 750px; transition-property: translate; transition-duration: 0.35s; }
+.speech.away .speech-boss { translate: 700px 0; }
+.speech-panel { position: absolute; left: 160px; right: 160px; top: 720px; height: 290px; padding: 40px 48px 20px 48px; background-color: #EBDDB8; border-width: 6px; border-color: #B08C48; border-radius: 12px; }
+.speech-text { flex-grow: 1; font-size: 44px; color: #24150D; white-space: normal; -unity-text-align: upper-left; }
+.speech-next { font-size: 26px; color: #7A1A16; -unity-text-align: middle-right; }
+.speech-name { position: absolute; right: 200px; top: 680px; width: 400px; height: 72px; font-size: 42px; color: #EBDDB8; background-color: #5E1815; border-width: 4px; border-color: #B08C48; border-radius: 6px; }

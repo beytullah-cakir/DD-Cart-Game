@@ -16,8 +16,9 @@ MonoBehaviour:
   art: {fileID: 2800000, guid: 8fd83c3efba042d4ab8a7737e679021e, type: 3}
   maxHp: 140
   rule: "Sersemletti\u011Fi kart sonraki tur oynanamaz. Kalkan vuru\u015Fun tamam\u0131n\u0131 keserse sersemletmez."
+  speech: "Bu kap\u0131dan alt\u0131 ki\u015Fi ge\xE7ti. Alt\u0131s\u0131 da eksik d\xF6nd\xFC. D\xF6n\xFCn, yoksa ta\u015F\u0131n alt\u0131nda kal\u0131rs\u0131n\u0131z."
   moves:
-  - title: "Yumruk"
+  - title: Yumruk
     effect: 0
     damage: 14
     hitsAll: 0
@@ -25,7 +26,7 @@ MonoBehaviour:
     turns: 0
     weight: 2
     maxUses: 0
-  - title: "Deprem"
+  - title: Deprem
     effect: 0
     damage: 8
     hitsAll: 1
@@ -33,7 +34,7 @@ MonoBehaviour:
     turns: 0
     weight: 1
     maxUses: 0
-  - title: "Sersemletme"
+  - title: Sersemletme
     effect: 1
     damage: 8
     hitsAll: 0

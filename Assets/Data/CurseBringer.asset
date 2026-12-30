@@ -12,12 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 73f73ee607dd3d845a55e7b3548375bd, type: 3}
   m_Name: CurseBringer
   m_EditorClassIdentifier: CardGame::BossData
-  title: "Lanet\u00E7i"
+  title: "Lanet\xE7i"
   art: {fileID: 2800000, guid: c8b68b7c571514f4b9a8f5e710b82982, type: 3}
   maxHp: 145
-  rule: "Her damga kart\u0131n zar\u0131n\u0131 3 d\u00FC\u015F\u00FCr\u00FCr. Kart\u0131 oynarken zar 15 veya \u00FCst\u00FC gelirse damgalar\u0131 silinir. \u0130yile\u015Ftirme 1 damga siler."
+  rule: "Her damga kart\u0131n zar\u0131n\u0131 3 d\xFC\u015F\xFCr\xFCr. Kart\u0131 oynarken zar 15 veya \xFCst\xFC gelirse damgalar\u0131 silinir. \u0130yile\u015Ftirme 1 damga siler."
+  speech: "Birer sikke al\u0131n, benden. Bedelini hemen istemem. Zar\u0131n\u0131z her d\xFC\u015Ft\xFC\u011F\xFCnde biraz biraz al\u0131r\u0131m."
   moves:
-  - title: "Lanetli Sikke"
+  - title: Lanetli Sikke
     effect: 13
     damage: 14
     hitsAll: 0
@@ -25,7 +26,7 @@ MonoBehaviour:
     turns: 0
     weight: 45
     maxUses: 0
-  - title: "Buhurdan"
+  - title: Buhurdan
     effect: 13
     damage: 5
     hitsAll: 1
@@ -33,7 +34,7 @@ MonoBehaviour:
     turns: 0
     weight: 30
     maxUses: 0
-  - title: "Damga Patlat"
+  - title: Damga Patlat
     effect: 14
     damage: 7
     hitsAll: 1

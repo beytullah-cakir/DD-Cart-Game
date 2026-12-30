@@ -12,12 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 73f73ee607dd3d845a55e7b3548375bd, type: 3}
   m_Name: RegeneratingBeast
   m_EditorClassIdentifier: CardGame::BossData
-  title: "Yenilenen Canavar"
+  title: Yenilenen Canavar
   art: {fileID: 2800000, guid: 421810589affe094b8b086c75de6aff1, type: 3}
   maxHp: 105
-  rule: "Her tur sonunda 5 can yeniler. O tur 15 veya daha \u00E7ok hasar yerse yenilenmez."
+  rule: "Her tur sonunda 5 can yeniler. O tur 15 veya daha \xE7ok hasar yerse yenilenmez."
+  speech: "S\u0131rt\u0131mdaki her m\u0131zra\u011F\u0131n bir sahibi vard\u0131. Hepsini yedim. Benim yaram kapan\u0131r, sizinki kapanmayacak."
   moves:
-  - title: "Et Koparma"
+  - title: Et Koparma
     effect: 8
     damage: 12
     hitsAll: 0

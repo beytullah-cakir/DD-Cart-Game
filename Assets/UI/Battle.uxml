@@ -92,5 +92,15 @@
             <ui:VisualElement class="tip-tail" picking-mode="Ignore" />
             <ui:Label name="boss-tip-text" class="tip-text" picking-mode="Ignore" />
         </ui:VisualElement>
+        <ui:Button name="speech" class="speech away">
+            <ui:VisualElement class="speech-stage" picking-mode="Ignore">
+                <ui:VisualElement name="speech-boss" class="speech-boss" picking-mode="Ignore" />
+                <ui:VisualElement class="speech-panel" picking-mode="Ignore">
+                    <ui:Label name="speech-text" class="speech-text" picking-mode="Ignore" />
+                    <ui:Label name="speech-next" class="speech-next" text="Devam etmek için tıkla" picking-mode="Ignore" />
+                </ui:VisualElement>
+                <ui:Label name="speech-name" class="speech-name" picking-mode="Ignore" />
+            </ui:VisualElement>
+        </ui:Button>
     </ui:VisualElement>
 </ui:UXML>

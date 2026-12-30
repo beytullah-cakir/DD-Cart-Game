@@ -12,12 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 73f73ee607dd3d845a55e7b3548375bd, type: 3}
   m_Name: HouseMaster
   m_EditorClassIdentifier: CardGame::BossData
-  title: "Salonun Sahibi"
+  title: Salonun Sahibi
   art: {fileID: 2800000, guid: 270a1d4bad003bb48b45c60ebfbf45c2, type: 3}
   maxHp: 135
-  rule: "Kendi zar\u0131n\u0131 atar, g\u00FCc\u00FC x0,7 ile x1,3 aras\u0131nda de\u011Fi\u015Fir. Can\u0131 yar\u0131ya inince maskesi k\u0131r\u0131l\u0131r, hasar\u0131 iki kat\u0131na \u00E7\u0131kar."
+  rule: "Kendi zar\u0131n\u0131 atar, g\xFCc\xFC x0,7 ile x1,3 aras\u0131nda de\u011Fi\u015Fir. Can\u0131 yar\u0131ya inince maskesi k\u0131r\u0131l\u0131r, hasar\u0131 iki kat\u0131na \xE7\u0131kar."
+  speech: "Alt\u0131n\u0131z\u0131 da hat\u0131rl\u0131yorum. Neyinizi ald\u0131\u011F\u0131m\u0131 da. Oturun, bir el daha oynayal\u0131m. Bu sefer can\u0131n\u0131za."
   moves:
-  - title: "Krupiye K\u00FCre\u011Fi"
+  - title: "Krupiye K\xFCre\u011Fi"
     effect: 18
     damage: 16
     hitsAll: 0
@@ -33,7 +34,7 @@ MonoBehaviour:
     turns: 0
     weight: 35
     maxUses: 0
-  - title: "Kasadan \u00C7ek"
+  - title: "Kasadan \xC7ek"
     effect: 20
     damage: 0
     hitsAll: 0
@@ -42,7 +43,7 @@ MonoBehaviour:
     weight: 20
     maxUses: 2
   champions:
-  - title: "Deprem"
+  - title: Deprem
     effect: 0
     damage: 6
     hitsAll: 1
@@ -50,7 +51,7 @@ MonoBehaviour:
     turns: 0
     weight: 0
     maxUses: 0
-  - title: "Et Koparma"
+  - title: Et Koparma
     effect: 8
     damage: 12
     hitsAll: 0
@@ -58,7 +59,7 @@ MonoBehaviour:
     turns: 0
     weight: 0
     maxUses: 0
-  - title: "Lanetli Sikke"
+  - title: Lanetli Sikke
     effect: 13
     damage: 12
     hitsAll: 0

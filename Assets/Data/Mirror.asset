@@ -12,12 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 73f73ee607dd3d845a55e7b3548375bd, type: 3}
   m_Name: Mirror
   m_EditorClassIdentifier: CardGame::BossData
-  title: "Ayna"
+  title: Ayna
   art: {fileID: 2800000, guid: 5ac155673fa73a34db0f4a401069774b, type: 3}
   maxHp: 130
-  rule: "O tur oynad\u0131\u011F\u0131n kart aynada g\u00F6r\u00FCn\u00FCr. Hamleni kopyalar, kart\u0131n\u0131 hapseder."
+  rule: "O tur oynad\u0131\u011F\u0131n kart aynada g\xF6r\xFCn\xFCr. Hamleni kopyalar, kart\u0131n\u0131 hapseder."
+  speech: "Ne g\xFCzel, ben geldim. Her darbenizi tan\u0131yorum, \xE7\xFCnk\xFC hepsi art\u0131k benim. Bakal\u0131m kendinize dayanabilecek misiniz?"
   moves:
-  - title: "Taklit"
+  - title: Taklit
     effect: 10
     damage: 11
     hitsAll: 0
@@ -33,7 +34,7 @@ MonoBehaviour:
     turns: 0
     weight: 25
     maxUses: 0
-  - title: "Ayna Hapsi"
+  - title: Ayna Hapsi
     effect: 12
     damage: 14
     hitsAll: 0

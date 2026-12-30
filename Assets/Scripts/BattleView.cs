@@ -22,6 +22,8 @@ public class BattleView : MonoBehaviour
     [SerializeField] RunData runData;
     [SerializeField] D20 die;
     [SerializeField] float readSeconds = 1.2f;
+    [Tooltip("Characters per second when a boss speaks.")]
+    [SerializeField] float speechSpeed = 35;
 
     Run run;
     CardData[] hand; // the cards on screen: three offers, or the team
@@ -35,6 +37,7 @@ public class BattleView : MonoBehaviour
     Button[] actions, rewardButtons;
     RewardOption[] options;
     int picked = -1; // the reward waiting for its card or move
+    bool speechClicked;
     bool? reroll; // the player's answer, null while waiting
     HpBar bossBar;
     HpBar[] bars = new HpBar[0];
@@ -71,6 +74,7 @@ public class BattleView : MonoBehaviour
         root.Q("actions").RegisterCallback<PointerOutEvent>(_ => ShowTip(-1));
         root.Q("boss").RegisterCallback<PointerEnterEvent>(_ => root.Q("boss-tip").RemoveFromClassList("away"));
         root.Q("boss").RegisterCallback<PointerLeaveEvent>(_ => root.Q("boss-tip").AddToClassList("away"));
+        root.Q<Button>("speech").clicked += () => speechClicked = true;
         root.Q<Button>("restart").clicked += NewRun;
         NewRun();
     }
@@ -108,10 +112,10 @@ public class BattleView : MonoBehaviour
         FlyIn(slots.Take(hand.Length), -OffScreen);
     }
 
-    // Black stage for "draft" or "reward-stage", the table for "".
+    // Dark table for "draft" or "reward-stage", no small boss yet for "speaking", the battle for "".
     void Stage(string name)
     {
-        foreach (var s in new[] { "draft", "reward-stage" }) root.Q("screen").EnableInClassList(s, s == name);
+        foreach (var s in new[] { "draft", "reward-stage", "speaking" }) root.Q("screen").EnableInClassList(s, s == name);
         root.Q("curtain").pickingMode = name == "" ? PickingMode.Ignore : PickingMode.Position;
     }
 
@@ -191,11 +195,45 @@ public class BattleView : MonoBehaviour
     void StartBattle(int known)
     {
         Deal(run.Fight(Boss));
-        Stage("");
+        Stage("speaking");
         FlyIn(slots.Take(hand.Length).Skip(known), OffScreen);
+        Log($"BAŞLADI {Boss.name} | {string.Join(", ", hand.Select(c => c.name))}");
+        StartCoroutine(Speech());
+    }
+
+    // The boss threatens the team, then the first turn starts. One click shows the whole text, the next one closes it.
+    IEnumerator Speech()
+    {
+        phase = Phase.Busy;
+        Say("");
+        Refresh();
+        yield return fly.WaitForCompletion();
+
+        var speech = root.Q<Button>("speech");
+        var text = root.Q<Label>("speech-text");
+        root.Q("speech-boss").style.backgroundImage = Boss.art;
+        root.Q<Label>("speech-name").text = Boss.title;
+        root.Q("speech-next").visible = false;
+        speech.RemoveFromClassList("away");
+        speech.Focus();
+        speechClicked = false;
+        for (float shown = 0; shown < Boss.speech.Length && !speechClicked; shown += Time.deltaTime * speechSpeed)
+        {
+            // The rest is there but clear, so a word never jumps to the next line while it is written.
+            text.text = Boss.speech.Insert((int)shown, "<alpha=#00>");
+            yield return null;
+        }
+        text.text = Boss.speech;
+        root.Q("speech-next").visible = true;
+        speechClicked = false;
+        yield return new WaitUntil(() => speechClicked);
+
+        root.Q("speech-next").style.visibility = StyleKeyword.Null;
+        speech.Blur();
+        speech.AddToClassList("away");
+        Stage("");
         phase = Phase.Pick;
         Say("Bir kart seç");
-        Log($"BAŞLADI {Boss.name} | {string.Join(", ", hand.Select(c => c.name))}");
         Refresh();
     }
 

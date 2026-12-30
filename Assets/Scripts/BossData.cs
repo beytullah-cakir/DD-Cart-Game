@@ -76,6 +76,8 @@ public class BossData : ScriptableObject
     public int maxHp;
     [TextArea, Tooltip("Special rule, shown to the player.")]
     public string rule;
+    [TextArea, Tooltip("What it says to the team before the first turn. At most 120 characters.")]
+    public string speech;
     [Tooltip("If a picked move is not possible, the first possible one in this list is used.")]
     public BossMove[] moves;
     [Tooltip("Moves borrowed by the Champion effect.")]
